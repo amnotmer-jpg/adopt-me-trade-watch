@@ -45,7 +45,6 @@
       "ef5de728ef38fe990448",
       "elve-08d1ec63ee10f1ae705d",
       "elve-0c3c058a27e3af79938f",
-      "elve-2c2e64da6149ca6d5b9c",
       "elve-2f0a55ef61be951459fe",
       "elve-31b70fca31913c31936f",
       "elve-3add90719b5607ef4b71",
@@ -59,6 +58,7 @@
       "elve-6f01536e44de8ca4a272",
       "elve-75ff600cced1e46cf263",
       "elve-7e506618681e608993c9",
+      "elve-7eef611495aced3cf85b",
       "elve-8d276298acc4d7b58dd9",
       "elve-8e5ee31b1bbf40f9b684",
       "elve-a1687d5f693fd9292149",
@@ -110,8 +110,9 @@
       "elve-07e519c09464b7750fe3",
       "elve-0cf2f2defe8ad5c31f18",
       "elve-1a282abdcaa39a024db3",
+      "elve-a1b3944a891c1efb5e59",
       "elve-a4580cb08328c47610a8",
-      "elve-ba49c854d49db2d0fc9b",
+      "elve-b98cd1d21e4ccf3a2288",
       "elve-bdf74026657adfa9adff",
       "elve-f4023d21ee19bab8ef6c",
       "elve-f5cf1fc062b05783c894",
@@ -164,6 +165,29 @@
   },
   "records": {
     "sugar_axolotl": [
+      {
+        "pet": "sugar_axolotl",
+        "source": "elvebredd",
+        "you_side": [],
+        "them_side": [
+          {
+            "name": "Sugar Axolotl",
+            "badges": "plain",
+            "count": 1
+          }
+        ],
+        "you_rp": null,
+        "them_rp": null,
+        "win_lose": null,
+        "username": "ijffjgi",
+        "lister": null,
+        "status": "offer",
+        "rel_time": "8s ago",
+        "exact_time": null,
+        "split_verified": false,
+        "fingerprint": "elve-7eef611495aced3cf85b",
+        "first_seen": "2026-12-18 07:10 UTC"
+      },
       {
         "pet": "sugar_axolotl",
         "source": "elvebredd",
@@ -1004,14 +1028,26 @@
         "split_verified": false,
         "fingerprint": "elve-6f01536e44de8ca4a272",
         "first_seen": "2026-12-08 01:29 UTC"
-      },
+      }
+    ],
+    "ssbd": [
       {
-        "pet": "sugar_axolotl",
+        "pet": "ssbd",
         "source": "elvebredd",
         "you_side": [],
         "them_side": [
           {
-            "name": "Sugar Axolotl",
+            "name": "Strawberry Shortcake Bat Dragon",
+            "badges": "plain",
+            "count": 1
+          },
+          {
+            "name": "Strawberry Shortcake Bat Dragon Backpack",
+            "badges": "plain",
+            "count": 1
+          },
+          {
+            "name": "Strawberry Shortcake Bat Dragon Sticker",
             "badges": "plain",
             "count": 1
           }
@@ -1019,17 +1055,98 @@
         "you_rp": null,
         "them_rp": null,
         "win_lose": null,
-        "username": "itspolinalol",
+        "username": "ijffjgi",
         "lister": null,
         "status": "offer",
-        "rel_time": "8s ago",
+        "rel_time": "13s ago",
         "exact_time": null,
         "split_verified": false,
-        "fingerprint": "elve-3add90719b5607ef4b71",
-        "first_seen": "2026-12-07 12:00 UTC"
-      }
-    ],
-    "ssbd": [
+        "fingerprint": "elve-b98cd1d21e4ccf3a2288",
+        "first_seen": "2026-12-18 07:10 UTC"
+      },
+      {
+        "pet": "ssbd",
+        "source": "elvebredd",
+        "you_side": [],
+        "them_side": [
+          {
+            "name": "Hyena",
+            "badges": "MFR",
+            "count": 1
+          },
+          {
+            "name": "Strawberry Shortcake Bat Dragon",
+            "badges": "FR",
+            "count": 1
+          },
+          {
+            "name": "Fly A Pet Potion Forever",
+            "badges": "FR",
+            "count": 1
+          },
+          {
+            "name": "Ride A Pet Potion Forever",
+            "badges": "FR",
+            "count": 1
+          },
+          {
+            "name": "Pet Handler Pro Certificate",
+            "badges": "FR",
+            "count": 1
+          },
+          {
+            "name": "Shadow Aura",
+            "badges": "FR",
+            "count": 1
+          },
+          {
+            "name": "Firey Aura",
+            "badges": "FR",
+            "count": 1
+          },
+          {
+            "name": "Flower Aura",
+            "badges": "FR",
+            "count": 1
+          },
+          {
+            "name": "Bunny Swirl",
+            "badges": "FR",
+            "count": 1
+          },
+          {
+            "name": "Mirai Moth",
+            "badges": "N",
+            "count": 1
+          },
+          {
+            "name": "Evil Chickatrice",
+            "badges": "N",
+            "count": 1
+          },
+          {
+            "name": "Golden Unicorn",
+            "badges": "FR",
+            "count": 1
+          },
+          {
+            "name": "Slimingo",
+            "badges": "FR",
+            "count": 1
+          }
+        ],
+        "you_rp": null,
+        "them_rp": null,
+        "win_lose": null,
+        "username": "EVl_ME0W",
+        "lister": null,
+        "status": "offer",
+        "rel_time": "14s ago",
+        "exact_time": null,
+        "split_verified": false,
+        "fingerprint": "elve-a1b3944a891c1efb5e59",
+        "first_seen": "2026-12-18 07:10 UTC"
+      },
       {
         "pet": "ssbd",
         "source": "elvebredd",
@@ -2034,64 +2151,6 @@
         "rel_time": "47 minute(s) ago",
         "exact_time": "2026-12-16 03:28:55",
         "fingerprint": "f7835c73533302fc27ba",
-        "first_seen": "2026-12-16 09:16 UTC"
-      },
-      {
-        "pet": "ssbd",
-        "source": "amtv",
-        "you_side": [
-          {
-            "name": "Candicorn",
-            "badges": "NFR",
-            "count": 1,
-            "amtv_id": "4072"
-          }
-        ],
-        "them_side": [
-          {
-            "name": "Strawberry Shortcake Bat Dragon",
-            "badges": "FR",
-            "count": 1
-          }
-        ],
-        "you_rp": 41.0,
-        "them_rp": 42.0,
-        "win_lose": "W by 1 RP",
-        "username": "Dadsxbox2412",
-        "lister": null,
-        "status": "Active",
-        "rel_time": "3 hour(s) ago",
-        "exact_time": "2026-12-16 00:44:35",
-        "fingerprint": "c3ae168cd394af2d0da5",
-        "first_seen": "2026-12-16 09:16 UTC"
-      },
-      {
-        "pet": "ssbd",
-        "source": "amtv",
-        "you_side": [
-          {
-            "name": "Rainbow Maker",
-            "badges": "plain",
-            "count": 1,
-            "amtv_id": "1121"
-          }
-        ],
-        "them_side": [
-          {
-            "name": "Strawberry Shortcake Bat Dragon",
-            "badges": "FR",
-            "count": 1
-          }
-        ],
-        "you_rp": 59.0,
-        "them_rp": 42.0,
-        "win_lose": "L by 17 RP",
-        "username": "SkyDriver527",
-        "lister": null,
-        "status": "Active",
-        "rel_time": "5 hour(s) ago",
-        "exact_time": "2026-12-15 22:38:29",
-        "fingerprint": "f449d11756a6c2cf9cc6",
         "first_seen": "2026-12-16 09:16 UTC"
       }
     ],
@@ -3824,5 +3883,5 @@
       }
     ]
   },
-  "last_check_at": "2026-12-18T01:39:53.686851+00:00"
+  "last_check_at": "2026-12-18T07:10:35.548932+00:00"
 }
