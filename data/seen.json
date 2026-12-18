@@ -49,6 +49,7 @@
       "elve-31b70fca31913c31936f",
       "elve-45486095cd2738511be0",
       "elve-488bbb67ea1269acc09c",
+      "elve-4966c0fa066a83d60e96",
       "elve-4dfde037332de8513e6e",
       "elve-4ff378bbb15c439290d8",
       "elve-606f4567a393c4f43983",
@@ -62,7 +63,6 @@
       "elve-8e5ee31b1bbf40f9b684",
       "elve-a1687d5f693fd9292149",
       "elve-a576a0c0d80a2936d19f",
-      "elve-b545bce46b70ce4a8c20",
       "elve-b8200edf3b043dfb2d66",
       "elve-d20c910725e4ced01529",
       "elve-de8bed8a07d9672e86df",
@@ -111,11 +111,11 @@
       "d13481e5148e366ccfa4",
       "d183214878dae24f55b4",
       "d8331e3720be1015ba49",
-      "db160d8f28323dc7ba6e",
       "de01e0658f2d324e40f3",
       "edca10409faeb947e6af",
       "elve-07e519c09464b7750fe3",
       "elve-0cf2f2defe8ad5c31f18",
+      "elve-154531e6bc1a7a74942f",
       "elve-1a282abdcaa39a024db3",
       "elve-5e0e5845ef6e5507f254",
       "elve-73d94f852db5a935e1cb",
@@ -128,7 +128,6 @@
       "elve-fb383a8982abf8c447cc",
       "f3181ee7d4165183cf6a",
       "f449d11756a6c2cf9cc6",
-      "f73e92ed0877114ba2e1",
       "fa010307492f8fcadcb4"
     ],
     "monkey_king": [
@@ -141,7 +140,6 @@
       "6e69a21e57c2992cab6c",
       "733566654f551cb7f23f",
       "7828320de17a3486c952",
-      "8095169757f584f3ba30",
       "8af577f3cb011162934f",
       "93e08d33cf079b733a87",
       "94277dd72edf9f7408ad",
@@ -175,6 +173,29 @@
   },
   "records": {
     "sugar_axolotl": [
+      {
+        "pet": "sugar_axolotl",
+        "source": "elvebredd",
+        "you_side": [],
+        "them_side": [
+          {
+            "name": "Sugar Axolotl",
+            "badges": "plain",
+            "count": 1
+          }
+        ],
+        "you_rp": null,
+        "them_rp": null,
+        "win_lose": null,
+        "username": "jurenemarj",
+        "lister": null,
+        "status": "offer",
+        "rel_time": "9s ago",
+        "exact_time": null,
+        "split_verified": false,
+        "fingerprint": "elve-4966c0fa066a83d60e96",
+        "first_seen": "2026-12-18 22:16 UTC"
+      },
       {
         "pet": "sugar_axolotl",
         "source": "elvebredd",
@@ -1015,14 +1036,26 @@
         "split_verified": false,
         "fingerprint": "elve-b8200edf3b043dfb2d66",
         "first_seen": "2026-12-09 07:50 UTC"
-      },
+      }
+    ],
+    "ssbd": [
       {
-        "pet": "sugar_axolotl",
+        "pet": "ssbd",
         "source": "elvebredd",
         "you_side": [],
         "them_side": [
           {
-            "name": "Sugar Axolotl",
+            "name": "Strawberry Shortcake Bat Dragon",
+            "badges": "plain",
+            "count": 1
+          },
+          {
+            "name": "Strawberry Shortcake Bat Dragon Backpack",
+            "badges": "plain",
+            "count": 1
+          },
+          {
+            "name": "Strawberry Shortcake Bat Dragon Sticker",
             "badges": "plain",
             "count": 1
           }
@@ -1030,17 +1063,15 @@
         "you_rp": null,
         "them_rp": null,
         "win_lose": null,
-        "username": "Luiza",
+        "username": "jurenemarj",
         "lister": null,
         "status": "offer",
-        "rel_time": "9s ago",
+        "rel_time": "13s ago",
         "exact_time": null,
         "split_verified": false,
-        "fingerprint": "elve-64b31b7d7c249ad86831",
-        "first_seen": "2026-12-08 23:30 UTC"
-      }
-    ],
-    "ssbd": [
+        "fingerprint": "elve-154531e6bc1a7a74942f",
+        "first_seen": "2026-12-18 22:16 UTC"
+      },
       {
         "pet": "ssbd",
         "source": "elvebredd",
@@ -2192,35 +2223,6 @@
         "split_verified": false,
         "fingerprint": "elve-1a282abdcaa39a024db3",
         "first_seen": "2026-12-16 19:29 UTC"
-      },
-      {
-        "pet": "ssbd",
-        "source": "amtv",
-        "you_side": [
-          {
-            "name": "Strawberry Shortcake Bat Dragon",
-            "badges": "plain",
-            "count": 1
-          }
-        ],
-        "them_side": [
-          {
-            "name": "Sugar Glider",
-            "badges": "R",
-            "count": 1,
-            "amtv_id": "1096"
-          }
-        ],
-        "you_rp": 42.0,
-        "them_rp": 30.0,
-        "win_lose": "L by 12 RP",
-        "username": "Racygracy67",
-        "lister": null,
-        "status": "Active",
-        "rel_time": "5 hour(s) ago",
-        "exact_time": "2026-12-16 14:49:01",
-        "fingerprint": "3cf3883c417df05a552a",
-        "first_seen": "2026-12-17 00:59 UTC"
       }
     ],
     "monkey_king": [
@@ -3971,5 +3973,5 @@
       }
     ]
   },
-  "last_check_at": "2026-12-18T18:26:47.099350+00:00"
+  "last_check_at": "2026-12-18T22:16:21.576374+00:00"
 }
