@@ -57,6 +57,7 @@
       "elve-63292c44c8e07e006a0a",
       "elve-64b31b7d7c249ad86831",
       "elve-6f01536e44de8ca4a272",
+      "elve-75ff600cced1e46cf263",
       "elve-7e506618681e608993c9",
       "elve-8d276298acc4d7b58dd9",
       "elve-8e5ee31b1bbf40f9b684",
@@ -66,7 +67,6 @@
       "elve-b8200edf3b043dfb2d66",
       "elve-d20c910725e4ced01529",
       "elve-de8bed8a07d9672e86df",
-      "elve-fd7943cc6b0c07d765d1",
       "f1980f28aaaff1fc7c44",
       "f5b196091b66d611f559",
       "f8e17c81fa493f9decee",
@@ -93,7 +93,6 @@
       "6a7bda2b3d2bd45fdf3c",
       "6e18c4007ee0bb4e6e12",
       "73f8e04fa731a28c1c65",
-      "7a15f0ba9eb8b1f492e5",
       "7bfaa56ff0c7bf2d9d5d",
       "87edbefe2106e20bab47",
       "a71c814992f7d141bf06",
@@ -109,9 +108,9 @@
       "de01e0658f2d324e40f3",
       "edca10409faeb947e6af",
       "elve-07e519c09464b7750fe3",
+      "elve-0cf2f2defe8ad5c31f18",
       "elve-1a282abdcaa39a024db3",
       "elve-a4580cb08328c47610a8",
-      "elve-a7b4df792c4cb26bf4c5",
       "elve-ba49c854d49db2d0fc9b",
       "elve-bdf74026657adfa9adff",
       "elve-f4023d21ee19bab8ef6c",
@@ -165,6 +164,29 @@
   },
   "records": {
     "sugar_axolotl": [
+      {
+        "pet": "sugar_axolotl",
+        "source": "elvebredd",
+        "you_side": [],
+        "them_side": [
+          {
+            "name": "Sugar Axolotl",
+            "badges": "plain",
+            "count": 1
+          }
+        ],
+        "you_rp": null,
+        "them_rp": null,
+        "win_lose": null,
+        "username": "Haiku",
+        "lister": null,
+        "status": "offer",
+        "rel_time": "10s ago",
+        "exact_time": null,
+        "split_verified": false,
+        "fingerprint": "elve-75ff600cced1e46cf263",
+        "first_seen": "2026-12-18 01:39 UTC"
+      },
       {
         "pet": "sugar_axolotl",
         "source": "elvebredd",
@@ -1005,14 +1027,26 @@
         "split_verified": false,
         "fingerprint": "elve-3add90719b5607ef4b71",
         "first_seen": "2026-12-07 12:00 UTC"
-      },
+      }
+    ],
+    "ssbd": [
       {
-        "pet": "sugar_axolotl",
+        "pet": "ssbd",
         "source": "elvebredd",
         "you_side": [],
         "them_side": [
           {
-            "name": "Sugar Axolotl",
+            "name": "Strawberry Shortcake Bat Dragon",
+            "badges": "plain",
+            "count": 1
+          },
+          {
+            "name": "Strawberry Shortcake Bat Dragon Backpack",
+            "badges": "plain",
+            "count": 1
+          },
+          {
+            "name": "Strawberry Shortcake Bat Dragon Sticker",
             "badges": "plain",
             "count": 1
           }
@@ -1020,17 +1054,15 @@
         "you_rp": null,
         "them_rp": null,
         "win_lose": null,
-        "username": "gtgtgrg",
+        "username": "Haiku",
         "lister": null,
         "status": "offer",
-        "rel_time": "9s ago",
+        "rel_time": "15s ago",
         "exact_time": null,
         "split_verified": false,
-        "fingerprint": "elve-2c2e64da6149ca6d5b9c",
-        "first_seen": "2026-12-07 02:34 UTC"
-      }
-    ],
-    "ssbd": [
+        "fingerprint": "elve-0cf2f2defe8ad5c31f18",
+        "first_seen": "2026-12-18 01:39 UTC"
+      },
       {
         "pet": "ssbd",
         "source": "elvebredd",
@@ -2061,39 +2093,6 @@
         "exact_time": "2026-12-15 22:38:29",
         "fingerprint": "f449d11756a6c2cf9cc6",
         "first_seen": "2026-12-16 09:16 UTC"
-      },
-      {
-        "pet": "ssbd",
-        "source": "elvebredd",
-        "you_side": [],
-        "them_side": [
-          {
-            "name": "Strawberry Shortcake Bat Dragon",
-            "badges": "plain",
-            "count": 1
-          },
-          {
-            "name": "Strawberry Shortcake Bat Dragon Backpack",
-            "badges": "plain",
-            "count": 1
-          },
-          {
-            "name": "Strawberry Shortcake Bat Dragon Sticker",
-            "badges": "plain",
-            "count": 1
-          }
-        ],
-        "you_rp": null,
-        "them_rp": null,
-        "win_lose": null,
-        "username": "Tiabeanie",
-        "lister": null,
-        "status": "offer",
-        "rel_time": "14s ago",
-        "exact_time": null,
-        "split_verified": false,
-        "fingerprint": "elve-ba49c854d49db2d0fc9b",
-        "first_seen": "2026-12-15 20:26 UTC"
       }
     ],
     "monkey_king": [
@@ -3825,5 +3824,5 @@
       }
     ]
   },
-  "last_check_at": "2026-12-17T22:30:11.206309+00:00"
+  "last_check_at": "2026-12-18T01:39:53.686851+00:00"
 }
