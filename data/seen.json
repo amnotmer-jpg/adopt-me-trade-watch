@@ -58,11 +58,11 @@
       "elve-75ff600cced1e46cf263",
       "elve-7e506618681e608993c9",
       "elve-7eef611495aced3cf85b",
+      "elve-8932f8b688e6e4795b82",
       "elve-8d276298acc4d7b58dd9",
       "elve-8e5ee31b1bbf40f9b684",
       "elve-a1687d5f693fd9292149",
       "elve-a576a0c0d80a2936d19f",
-      "elve-b8200edf3b043dfb2d66",
       "elve-c058a11b30143de61135",
       "elve-d20c910725e4ced01529",
       "elve-de8bed8a07d9672e86df",
@@ -95,7 +95,6 @@
       "4e5fe00c59378c414f59",
       "5e7bab185185232727ca",
       "5fc78989fb2a0a179a7a",
-      "62e2a2f75e7605ba3e8f",
       "62e8a0c5244a947bf57f",
       "6a7bda2b3d2bd45fdf3c",
       "6e18c4007ee0bb4e6e12",
@@ -116,11 +115,11 @@
       "elve-07e519c09464b7750fe3",
       "elve-0cf2f2defe8ad5c31f18",
       "elve-154531e6bc1a7a74942f",
-      "elve-1a282abdcaa39a024db3",
       "elve-2aee03cc5dcfc5f4b4fe",
       "elve-5e0e5845ef6e5507f254",
       "elve-73d94f852db5a935e1cb",
       "elve-84407eb1ce71a8311390",
+      "elve-9c40f53efa21e772b2a5",
       "elve-a1b3944a891c1efb5e59",
       "elve-b98cd1d21e4ccf3a2288",
       "elve-bdf74026657adfa9adff",
@@ -175,6 +174,29 @@
   },
   "records": {
     "sugar_axolotl": [
+      {
+        "pet": "sugar_axolotl",
+        "source": "elvebredd",
+        "you_side": [],
+        "them_side": [
+          {
+            "name": "Sugar Axolotl",
+            "badges": "plain",
+            "count": 1
+          }
+        ],
+        "you_rp": null,
+        "them_rp": null,
+        "win_lose": null,
+        "username": "trade2000",
+        "lister": null,
+        "status": "offer",
+        "rel_time": "9s ago",
+        "exact_time": null,
+        "split_verified": false,
+        "fingerprint": "elve-8932f8b688e6e4795b82",
+        "first_seen": "2026-12-19 06:27 UTC"
+      },
       {
         "pet": "sugar_axolotl",
         "source": "elvebredd",
@@ -1015,14 +1037,26 @@
         "split_verified": false,
         "fingerprint": "elve-2f0a55ef61be951459fe",
         "first_seen": "2026-12-10 10:50 UTC"
-      },
+      }
+    ],
+    "ssbd": [
       {
-        "pet": "sugar_axolotl",
+        "pet": "ssbd",
         "source": "elvebredd",
         "you_side": [],
         "them_side": [
           {
-            "name": "Sugar Axolotl",
+            "name": "Strawberry Shortcake Bat Dragon",
+            "badges": "plain",
+            "count": 1
+          },
+          {
+            "name": "Strawberry Shortcake Bat Dragon Backpack",
+            "badges": "plain",
+            "count": 1
+          },
+          {
+            "name": "Strawberry Shortcake Bat Dragon Sticker",
             "badges": "plain",
             "count": 1
           }
@@ -1030,17 +1064,15 @@
         "you_rp": null,
         "them_rp": null,
         "win_lose": null,
-        "username": "jaybay",
+        "username": "trade2000",
         "lister": null,
         "status": "offer",
-        "rel_time": "8s ago",
+        "rel_time": "14s ago",
         "exact_time": null,
         "split_verified": false,
-        "fingerprint": "elve-45486095cd2738511be0",
-        "first_seen": "2026-12-09 22:47 UTC"
-      }
-    ],
-    "ssbd": [
+        "fingerprint": "elve-9c40f53efa21e772b2a5",
+        "first_seen": "2026-12-19 06:27 UTC"
+      },
       {
         "pet": "ssbd",
         "source": "elvebredd",
@@ -2193,47 +2225,6 @@
         "split_verified": false,
         "fingerprint": "elve-f4023d21ee19bab8ef6c",
         "first_seen": "2026-12-17 00:59 UTC"
-      },
-      {
-        "pet": "ssbd",
-        "source": "amtv",
-        "you_side": [
-          {
-            "name": "Strawberry Shortcake Bat Dragon",
-            "badges": "FR",
-            "count": 1
-          }
-        ],
-        "them_side": [
-          {
-            "name": "Fairy Bat Dragon",
-            "badges": "FR",
-            "count": 1,
-            "amtv_id": "2613"
-          },
-          {
-            "name": "Dragonfruit Fox",
-            "badges": "NFR",
-            "count": 1,
-            "amtv_id": "3978"
-          },
-          {
-            "name": "Ride-A-Pet Potion",
-            "badges": "plain",
-            "count": 1,
-            "amtv_id": "147"
-          }
-        ],
-        "you_rp": 38.0,
-        "them_rp": 37.0,
-        "win_lose": "L by 1 RP",
-        "username": "DreamXstar",
-        "lister": null,
-        "status": "Active",
-        "rel_time": "2 hour(s) ago",
-        "exact_time": "2026-12-16 23:52:10",
-        "fingerprint": "b10a5bf0ba9b88862c98",
-        "first_seen": "2026-12-17 06:55 UTC"
       }
     ],
     "monkey_king": [
@@ -3984,5 +3975,5 @@
       }
     ]
   },
-  "last_check_at": "2026-12-19T01:19:50.328398+00:00"
+  "last_check_at": "2026-12-19T06:27:52.747263+00:00"
 }
