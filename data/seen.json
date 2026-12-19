@@ -47,7 +47,6 @@
       "elve-0c3c058a27e3af79938f",
       "elve-2f0a55ef61be951459fe",
       "elve-31b70fca31913c31936f",
-      "elve-45486095cd2738511be0",
       "elve-488bbb67ea1269acc09c",
       "elve-4966c0fa066a83d60e96",
       "elve-4dfde037332de8513e6e",
@@ -63,6 +62,7 @@
       "elve-8e5ee31b1bbf40f9b684",
       "elve-a1687d5f693fd9292149",
       "elve-a576a0c0d80a2936d19f",
+      "elve-aa05c4eb650abc7ecbc7",
       "elve-c058a11b30143de61135",
       "elve-d20c910725e4ced01529",
       "elve-de8bed8a07d9672e86df",
@@ -116,6 +116,7 @@
       "elve-0cf2f2defe8ad5c31f18",
       "elve-154531e6bc1a7a74942f",
       "elve-2aee03cc5dcfc5f4b4fe",
+      "elve-51bbd5c394357a64d138",
       "elve-5e0e5845ef6e5507f254",
       "elve-73d94f852db5a935e1cb",
       "elve-84407eb1ce71a8311390",
@@ -174,6 +175,29 @@
   },
   "records": {
     "sugar_axolotl": [
+      {
+        "pet": "sugar_axolotl",
+        "source": "elvebredd",
+        "you_side": [],
+        "them_side": [
+          {
+            "name": "Sugar Axolotl",
+            "badges": "plain",
+            "count": 1
+          }
+        ],
+        "you_rp": null,
+        "them_rp": null,
+        "win_lose": null,
+        "username": "cloe",
+        "lister": null,
+        "status": "offer",
+        "rel_time": "9s ago",
+        "exact_time": null,
+        "split_verified": false,
+        "fingerprint": "elve-aa05c4eb650abc7ecbc7",
+        "first_seen": "2026-12-19 12:38 UTC"
+      },
       {
         "pet": "sugar_axolotl",
         "source": "elvebredd",
@@ -1014,14 +1038,26 @@
         "exact_time": "2026-12-10 11:20:04",
         "fingerprint": "6f3323666de544ddb801",
         "first_seen": "2026-12-11 03:55 UTC"
-      },
+      }
+    ],
+    "ssbd": [
       {
-        "pet": "sugar_axolotl",
+        "pet": "ssbd",
         "source": "elvebredd",
         "you_side": [],
         "them_side": [
           {
-            "name": "Sugar Axolotl",
+            "name": "Strawberry Shortcake Bat Dragon",
+            "badges": "plain",
+            "count": 1
+          },
+          {
+            "name": "Strawberry Shortcake Bat Dragon Backpack",
+            "badges": "plain",
+            "count": 1
+          },
+          {
+            "name": "Strawberry Shortcake Bat Dragon Sticker",
             "badges": "plain",
             "count": 1
           }
@@ -1029,17 +1065,15 @@
         "you_rp": null,
         "them_rp": null,
         "win_lose": null,
-        "username": "Qwerrrrrrr",
+        "username": "cloe",
         "lister": null,
         "status": "offer",
-        "rel_time": "8s ago",
+        "rel_time": "14s ago",
         "exact_time": null,
         "split_verified": false,
-        "fingerprint": "elve-2f0a55ef61be951459fe",
-        "first_seen": "2026-12-10 10:50 UTC"
-      }
-    ],
-    "ssbd": [
+        "fingerprint": "elve-51bbd5c394357a64d138",
+        "first_seen": "2026-12-19 12:38 UTC"
+      },
       {
         "pet": "ssbd",
         "source": "elvebredd",
@@ -2192,39 +2226,6 @@
         "exact_time": "2026-12-17 01:47:07",
         "fingerprint": "18c392ee69bad449ed7a",
         "first_seen": "2026-12-17 06:55 UTC"
-      },
-      {
-        "pet": "ssbd",
-        "source": "elvebredd",
-        "you_side": [],
-        "them_side": [
-          {
-            "name": "Strawberry Shortcake Bat Dragon",
-            "badges": "plain",
-            "count": 1
-          },
-          {
-            "name": "Strawberry Shortcake Bat Dragon Backpack",
-            "badges": "plain",
-            "count": 1
-          },
-          {
-            "name": "Strawberry Shortcake Bat Dragon Sticker",
-            "badges": "plain",
-            "count": 1
-          }
-        ],
-        "you_rp": null,
-        "them_rp": null,
-        "win_lose": null,
-        "username": "Yukizinha",
-        "lister": null,
-        "status": "offer",
-        "rel_time": "14s ago",
-        "exact_time": null,
-        "split_verified": false,
-        "fingerprint": "elve-f4023d21ee19bab8ef6c",
-        "first_seen": "2026-12-17 00:59 UTC"
       }
     ],
     "monkey_king": [
@@ -3975,5 +3976,5 @@
       }
     ]
   },
-  "last_check_at": "2026-12-19T06:27:52.747263+00:00"
+  "last_check_at": "2026-12-19T12:38:41.524392+00:00"
 }
