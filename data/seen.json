@@ -11,7 +11,6 @@
       "19206f3417d41f5f6b49",
       "218e9bacf7ee1d4448b4",
       "22461dc11430f3fe16b9",
-      "231e66d35f6cff0bada6",
       "2c4f98890e3718b9a8cf",
       "304739b69e3320fbb6ba",
       "331ad01fd069ea22d6e6",
@@ -53,6 +52,7 @@
       "elve-4c0e3976eec9d73d31aa",
       "elve-4dfde037332de8513e6e",
       "elve-4ff378bbb15c439290d8",
+      "elve-53c0dd2096731754497b",
       "elve-606f4567a393c4f43983",
       "elve-63292c44c8e07e006a0a",
       "elve-66802903b753b77d277e",
@@ -76,7 +76,6 @@
     ],
     "ssbd": [
       "0bb71a906c609fbdd977",
-      "0cf06614898a1845c668",
       "101715306b95ec662a3c",
       "11a32dcc80064bbfc1fa",
       "16ae6f22c41ce26f0baa",
@@ -116,6 +115,7 @@
       "elve-0cf2f2defe8ad5c31f18",
       "elve-154531e6bc1a7a74942f",
       "elve-2044b6d5a6f9d36bb474",
+      "elve-22b91d07d6ac8ebe4c3e",
       "elve-2aee03cc5dcfc5f4b4fe",
       "elve-49cbae5166a721d6d595",
       "elve-508fd68d1440050c44fe",
@@ -180,6 +180,29 @@
   },
   "records": {
     "sugar_axolotl": [
+      {
+        "pet": "sugar_axolotl",
+        "source": "elvebredd",
+        "you_side": [],
+        "them_side": [
+          {
+            "name": "Sugar Axolotl",
+            "badges": "plain",
+            "count": 1
+          }
+        ],
+        "you_rp": null,
+        "them_rp": null,
+        "win_lose": null,
+        "username": "UOEYWid",
+        "lister": null,
+        "status": "offer",
+        "rel_time": "9s ago",
+        "exact_time": null,
+        "split_verified": false,
+        "fingerprint": "elve-53c0dd2096731754497b",
+        "first_seen": "2026-12-20 17:46 UTC"
+      },
       {
         "pet": "sugar_axolotl",
         "source": "elvebredd",
@@ -936,14 +959,26 @@
         "exact_time": "2026-12-13 10:57:41",
         "fingerprint": "7b1ec8adbd86e5d33336",
         "first_seen": "2026-12-13 15:59 UTC"
-      },
+      }
+    ],
+    "ssbd": [
       {
-        "pet": "sugar_axolotl",
+        "pet": "ssbd",
         "source": "elvebredd",
         "you_side": [],
         "them_side": [
           {
-            "name": "Sugar Axolotl",
+            "name": "Strawberry Shortcake Bat Dragon",
+            "badges": "plain",
+            "count": 1
+          },
+          {
+            "name": "Strawberry Shortcake Bat Dragon Backpack",
+            "badges": "plain",
+            "count": 1
+          },
+          {
+            "name": "Strawberry Shortcake Bat Dragon Sticker",
             "badges": "plain",
             "count": 1
           }
@@ -951,17 +986,15 @@
         "you_rp": null,
         "them_rp": null,
         "win_lose": null,
-        "username": "remainsofemm",
+        "username": "UOEYWid",
         "lister": null,
         "status": "offer",
-        "rel_time": "10s ago",
+        "rel_time": "14s ago",
         "exact_time": null,
         "split_verified": false,
-        "fingerprint": "elve-4ff378bbb15c439290d8",
-        "first_seen": "2026-12-13 02:14 UTC"
-      }
-    ],
-    "ssbd": [
+        "fingerprint": "elve-22b91d07d6ac8ebe4c3e",
+        "first_seen": "2026-12-20 17:46 UTC"
+      },
       {
         "pet": "ssbd",
         "source": "elvebredd",
@@ -2133,35 +2166,6 @@
         "rel_time": "2 hour(s) ago",
         "exact_time": "2026-12-17 11:21:25",
         "fingerprint": "5fc78989fb2a0a179a7a",
-        "first_seen": "2026-12-17 18:43 UTC"
-      },
-      {
-        "pet": "ssbd",
-        "source": "amtv",
-        "you_side": [
-          {
-            "name": "Goose",
-            "badges": "R",
-            "count": 1,
-            "amtv_id": "1603"
-          }
-        ],
-        "them_side": [
-          {
-            "name": "Strawberry Shortcake Bat Dragon",
-            "badges": "FR",
-            "count": 1
-          }
-        ],
-        "you_rp": 41.0,
-        "them_rp": 38.0,
-        "win_lose": "L by 3 RP",
-        "username": "Shadowmaker71",
-        "lister": null,
-        "status": "Active",
-        "rel_time": "2 hour(s) ago",
-        "exact_time": "2026-12-17 11:18:47",
-        "fingerprint": "3d264d385b262b88867d",
         "first_seen": "2026-12-17 18:43 UTC"
       }
     ],
@@ -3913,5 +3917,5 @@
       }
     ]
   },
-  "last_check_at": "2026-12-20T13:14:02.798460+00:00"
+  "last_check_at": "2026-12-20T17:46:49.592183+00:00"
 }
