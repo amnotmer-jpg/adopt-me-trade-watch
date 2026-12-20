@@ -51,7 +51,6 @@
       "elve-4966c0fa066a83d60e96",
       "elve-4c0e3976eec9d73d31aa",
       "elve-4dfde037332de8513e6e",
-      "elve-4ff378bbb15c439290d8",
       "elve-53c0dd2096731754497b",
       "elve-606f4567a393c4f43983",
       "elve-63292c44c8e07e006a0a",
@@ -63,6 +62,7 @@
       "elve-8e5ee31b1bbf40f9b684",
       "elve-8f00524d4f03af8bf821",
       "elve-953873ab3f96ce1b3ce7",
+      "elve-9915f851184f3e75b284",
       "elve-a1687d5f693fd9292149",
       "elve-a576a0c0d80a2936d19f",
       "elve-aa05c4eb650abc7ecbc7",
@@ -114,6 +114,7 @@
       "elve-07e519c09464b7750fe3",
       "elve-0cf2f2defe8ad5c31f18",
       "elve-154531e6bc1a7a74942f",
+      "elve-1b63cb4feb76b1e42877",
       "elve-2044b6d5a6f9d36bb474",
       "elve-22b91d07d6ac8ebe4c3e",
       "elve-2aee03cc5dcfc5f4b4fe",
@@ -180,6 +181,29 @@
   },
   "records": {
     "sugar_axolotl": [
+      {
+        "pet": "sugar_axolotl",
+        "source": "elvebredd",
+        "you_side": [],
+        "them_side": [
+          {
+            "name": "Sugar Axolotl",
+            "badges": "plain",
+            "count": 1
+          }
+        ],
+        "you_rp": null,
+        "them_rp": null,
+        "win_lose": null,
+        "username": "C4TS_4_C4RR0T",
+        "lister": null,
+        "status": "offer",
+        "rel_time": "8s ago",
+        "exact_time": null,
+        "split_verified": false,
+        "fingerprint": "elve-9915f851184f3e75b284",
+        "first_seen": "2026-12-20 20:46 UTC"
+      },
       {
         "pet": "sugar_axolotl",
         "source": "elvebredd",
@@ -906,62 +930,42 @@
         "split_verified": false,
         "fingerprint": "elve-606f4567a393c4f43983",
         "first_seen": "2026-12-13 15:59 UTC"
-      },
+      }
+    ],
+    "ssbd": [
       {
-        "pet": "sugar_axolotl",
-        "source": "amtv",
-        "you_side": [
-          {
-            "name": "Ride-A-Pet Potion",
-            "badges": "plain",
-            "count": 1,
-            "amtv_id": "147"
-          },
-          {
-            "name": "Pet Handler Pro Certificate",
-            "badges": "plain",
-            "count": 1,
-            "amtv_id": "2460"
-          },
-          {
-            "name": "Pet Handler Pro Certificate",
-            "badges": "plain",
-            "count": 1,
-            "amtv_id": "2460"
-          },
-          {
-            "name": "Pet Handler Pro Certificate",
-            "badges": "plain",
-            "count": 1,
-            "amtv_id": "2460"
-          },
-          {
-            "name": "Pet Handler Pro Certificate",
-            "badges": "plain",
-            "count": 1,
-            "amtv_id": "2460"
-          }
-        ],
+        "pet": "ssbd",
+        "source": "elvebredd",
+        "you_side": [],
         "them_side": [
           {
-            "name": "Sugar Axolotl",
+            "name": "Strawberry Shortcake Bat Dragon",
+            "badges": "plain",
+            "count": 1
+          },
+          {
+            "name": "Strawberry Shortcake Bat Dragon Backpack",
+            "badges": "plain",
+            "count": 1
+          },
+          {
+            "name": "Strawberry Shortcake Bat Dragon Sticker",
             "badges": "plain",
             "count": 1
           }
         ],
-        "you_rp": 8.52,
-        "them_rp": 8.6,
-        "win_lose": "W by 0.08 RP",
-        "username": "Domvns",
+        "you_rp": null,
+        "them_rp": null,
+        "win_lose": null,
+        "username": "C4TS_4_C4RR0T",
         "lister": null,
-        "status": "Active",
-        "rel_time": "1 minute(s) ago",
-        "exact_time": "2026-12-13 10:57:41",
-        "fingerprint": "7b1ec8adbd86e5d33336",
-        "first_seen": "2026-12-13 15:59 UTC"
-      }
-    ],
-    "ssbd": [
+        "status": "offer",
+        "rel_time": "13s ago",
+        "exact_time": null,
+        "split_verified": false,
+        "fingerprint": "elve-1b63cb4feb76b1e42877",
+        "first_seen": "2026-12-20 20:46 UTC"
+      },
       {
         "pet": "ssbd",
         "source": "elvebredd",
@@ -2137,35 +2141,6 @@
         "rel_time": "2 hour(s) ago",
         "exact_time": "2026-12-17 11:22:13",
         "fingerprint": "bc0aa5f03e106c5dad6a",
-        "first_seen": "2026-12-17 18:43 UTC"
-      },
-      {
-        "pet": "ssbd",
-        "source": "amtv",
-        "you_side": [
-          {
-            "name": "Lion",
-            "badges": "NR",
-            "count": 1,
-            "amtv_id": "18"
-          }
-        ],
-        "them_side": [
-          {
-            "name": "Strawberry Shortcake Bat Dragon",
-            "badges": "FR",
-            "count": 1
-          }
-        ],
-        "you_rp": 41.0,
-        "them_rp": 38.0,
-        "win_lose": "L by 3 RP",
-        "username": "Ashleylol00",
-        "lister": null,
-        "status": "Active",
-        "rel_time": "2 hour(s) ago",
-        "exact_time": "2026-12-17 11:21:25",
-        "fingerprint": "5fc78989fb2a0a179a7a",
         "first_seen": "2026-12-17 18:43 UTC"
       }
     ],
@@ -3917,5 +3892,5 @@
       }
     ]
   },
-  "last_check_at": "2026-12-20T17:46:49.592183+00:00"
+  "last_check_at": "2026-12-20T20:46:25.038717+00:00"
 }
