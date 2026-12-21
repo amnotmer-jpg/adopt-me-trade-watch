@@ -51,7 +51,6 @@
       "elve-4c0e3976eec9d73d31aa",
       "elve-4dfde037332de8513e6e",
       "elve-53c0dd2096731754497b",
-      "elve-606f4567a393c4f43983",
       "elve-63292c44c8e07e006a0a",
       "elve-66802903b753b77d277e",
       "elve-75ff600cced1e46cf263",
@@ -66,6 +65,7 @@
       "elve-a576a0c0d80a2936d19f",
       "elve-aa05c4eb650abc7ecbc7",
       "elve-c058a11b30143de61135",
+      "elve-c2fc27cabb81011c4f22",
       "elve-de8bed8a07d9672e86df",
       "elve-df2f8b4eac92490922c3",
       "elve-e625305cdc07e8a30755",
@@ -119,6 +119,7 @@
       "elve-2aee03cc5dcfc5f4b4fe",
       "elve-4879237d2e5968c703cc",
       "elve-49cbae5166a721d6d595",
+      "elve-4d3d70ffe8d802f70083",
       "elve-508fd68d1440050c44fe",
       "elve-51bbd5c394357a64d138",
       "elve-5e0e5845ef6e5507f254",
@@ -182,6 +183,29 @@
   },
   "records": {
     "sugar_axolotl": [
+      {
+        "pet": "sugar_axolotl",
+        "source": "elvebredd",
+        "you_side": [],
+        "them_side": [
+          {
+            "name": "Sugar Axolotl",
+            "badges": "plain",
+            "count": 1
+          }
+        ],
+        "you_rp": null,
+        "them_rp": null,
+        "win_lose": null,
+        "username": "Tirex",
+        "lister": null,
+        "status": "offer",
+        "rel_time": "9s ago",
+        "exact_time": null,
+        "split_verified": false,
+        "fingerprint": "elve-c2fc27cabb81011c4f22",
+        "first_seen": "2026-12-21 02:55 UTC"
+      },
       {
         "pet": "sugar_axolotl",
         "source": "elvebredd",
@@ -902,38 +926,42 @@
         "split_verified": false,
         "fingerprint": "elve-08d1ec63ee10f1ae705d",
         "first_seen": "2026-12-14 06:05 UTC"
-      },
-      {
-        "pet": "sugar_axolotl",
-        "source": "amtv",
-        "you_side": [
-          {
-            "name": "Sugar Axolotl",
-            "badges": "FR",
-            "count": 1
-          }
-        ],
-        "them_side": [
-          {
-            "name": "Clownfish",
-            "badges": "MFR",
-            "count": 1,
-            "amtv_id": "137"
-          }
-        ],
-        "you_rp": 9.0,
-        "them_rp": 8.0,
-        "win_lose": "L by 1 RP",
-        "username": "SkyDriver527",
-        "lister": null,
-        "status": "Active",
-        "rel_time": "15 hour(s) ago",
-        "exact_time": "2026-12-14 05:08:43",
-        "fingerprint": "153c88f36fd7aa563efc",
-        "first_seen": "2026-12-15 01:23 UTC"
       }
     ],
     "ssbd": [
+      {
+        "pet": "ssbd",
+        "source": "elvebredd",
+        "you_side": [],
+        "them_side": [
+          {
+            "name": "Strawberry Shortcake Bat Dragon",
+            "badges": "plain",
+            "count": 1
+          },
+          {
+            "name": "Strawberry Shortcake Bat Dragon Backpack",
+            "badges": "plain",
+            "count": 1
+          },
+          {
+            "name": "Strawberry Shortcake Bat Dragon Sticker",
+            "badges": "plain",
+            "count": 1
+          }
+        ],
+        "you_rp": null,
+        "them_rp": null,
+        "win_lose": null,
+        "username": "Tirex",
+        "lister": null,
+        "status": "offer",
+        "rel_time": "14s ago",
+        "exact_time": null,
+        "split_verified": false,
+        "fingerprint": "elve-4d3d70ffe8d802f70083",
+        "first_seen": "2026-12-21 02:55 UTC"
+      },
       {
         "pet": "ssbd",
         "source": "elvebredd",
@@ -2073,35 +2101,6 @@
         "split_verified": false,
         "fingerprint": "elve-bdf74026657adfa9adff",
         "first_seen": "2026-12-17 13:53 UTC"
-      },
-      {
-        "pet": "ssbd",
-        "source": "amtv",
-        "you_side": [
-          {
-            "name": "Strawberry Shortcake Bat Dragon",
-            "badges": "plain",
-            "count": 1
-          }
-        ],
-        "them_side": [
-          {
-            "name": "Undead Jousting Horse",
-            "badges": "plain",
-            "count": 1,
-            "amtv_id": "1398"
-          }
-        ],
-        "you_rp": 38.0,
-        "them_rp": 29.0,
-        "win_lose": "L by 9 RP",
-        "username": "Golden10",
-        "lister": null,
-        "status": "Active",
-        "rel_time": "31 minute(s) ago",
-        "exact_time": "2026-12-17 13:12:19",
-        "fingerprint": "b5d3149ddd84a573c6ba",
-        "first_seen": "2026-12-17 18:43 UTC"
       }
     ],
     "monkey_king": [
@@ -3852,5 +3851,5 @@
       }
     ]
   },
-  "last_check_at": "2026-12-20T23:55:19.252896+00:00"
+  "last_check_at": "2026-12-21T02:55:46.467616+00:00"
 }
