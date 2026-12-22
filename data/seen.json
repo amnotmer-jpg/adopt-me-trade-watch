@@ -40,7 +40,6 @@
       "ec622e70c292144a7c60",
       "ed7624171b05df01b77a",
       "ef5de728ef38fe990448",
-      "elve-0c3c058a27e3af79938f",
       "elve-2df308b3ae3f83de66df",
       "elve-2f25794d28a697bc73a1",
       "elve-31b70fca31913c31936f",
@@ -51,6 +50,7 @@
       "elve-53c0dd2096731754497b",
       "elve-547807462b972c477f6c",
       "elve-63292c44c8e07e006a0a",
+      "elve-63d4227bf4eef2100a3f",
       "elve-66802903b753b77d277e",
       "elve-75ff600cced1e46cf263",
       "elve-7eef611495aced3cf85b",
@@ -101,6 +101,7 @@
       "7cb7876136bf26f8ef2c",
       "87edbefe2106e20bab47",
       "b10a5bf0ba9b88862c98",
+      "b4451733c705c38a474c",
       "b9e96e55bc368a88c289",
       "bc0aa5f03e106c5dad6a",
       "be7f956656d0fe56952d",
@@ -109,12 +110,12 @@
       "d8331e3720be1015ba49",
       "de01e0658f2d324e40f3",
       "edca10409faeb947e6af",
-      "elve-0cf2f2defe8ad5c31f18",
       "elve-154531e6bc1a7a74942f",
       "elve-1b63cb4feb76b1e42877",
       "elve-2044b6d5a6f9d36bb474",
       "elve-22b91d07d6ac8ebe4c3e",
       "elve-2aee03cc5dcfc5f4b4fe",
+      "elve-4819eea900852dcf9c45",
       "elve-4879237d2e5968c703cc",
       "elve-49cbae5166a721d6d595",
       "elve-4d3d70ffe8d802f70083",
@@ -184,6 +185,29 @@
   },
   "records": {
     "sugar_axolotl": [
+      {
+        "pet": "sugar_axolotl",
+        "source": "elvebredd",
+        "you_side": [],
+        "them_side": [
+          {
+            "name": "Sugar Axolotl",
+            "badges": "plain",
+            "count": 1
+          }
+        ],
+        "you_rp": null,
+        "them_rp": null,
+        "win_lose": null,
+        "username": "Kristis",
+        "lister": null,
+        "status": "offer",
+        "rel_time": "9s ago",
+        "exact_time": null,
+        "split_verified": false,
+        "fingerprint": "elve-63d4227bf4eef2100a3f",
+        "first_seen": "2026-12-22 07:59 UTC"
+      },
       {
         "pet": "sugar_axolotl",
         "source": "elvebredd",
@@ -850,38 +874,42 @@
         "split_verified": false,
         "fingerprint": "elve-4dfde037332de8513e6e",
         "first_seen": "2026-12-15 20:26 UTC"
-      },
+      }
+    ],
+    "ssbd": [
       {
-        "pet": "sugar_axolotl",
-        "source": "amtv",
-        "you_side": [
+        "pet": "ssbd",
+        "source": "elvebredd",
+        "you_side": [],
+        "them_side": [
           {
-            "name": "Sugar Axolotl",
+            "name": "Strawberry Shortcake Bat Dragon",
+            "badges": "plain",
+            "count": 1
+          },
+          {
+            "name": "Strawberry Shortcake Bat Dragon Backpack",
+            "badges": "plain",
+            "count": 1
+          },
+          {
+            "name": "Strawberry Shortcake Bat Dragon Sticker",
             "badges": "plain",
             "count": 1
           }
         ],
-        "them_side": [
-          {
-            "name": "Clownfish",
-            "badges": "MFR",
-            "count": 1,
-            "amtv_id": "137"
-          }
-        ],
-        "you_rp": 8.6,
-        "them_rp": 8.0,
-        "win_lose": "L by 0.6 RP",
-        "username": "SkyDriver527",
+        "you_rp": null,
+        "them_rp": null,
+        "win_lose": null,
+        "username": "Kristis",
         "lister": null,
-        "status": "Active",
-        "rel_time": "1 hour(s) ago",
-        "exact_time": "2026-12-15 13:42:00",
-        "fingerprint": "76ddfd66707d40c2cdf1",
-        "first_seen": "2026-12-15 20:26 UTC"
-      }
-    ],
-    "ssbd": [
+        "status": "offer",
+        "rel_time": "14s ago",
+        "exact_time": null,
+        "split_verified": false,
+        "fingerprint": "elve-4819eea900852dcf9c45",
+        "first_seen": "2026-12-22 07:59 UTC"
+      },
       {
         "pet": "ssbd",
         "source": "elvebredd",
@@ -914,6 +942,47 @@
         "split_verified": false,
         "fingerprint": "elve-654d5f59ee1448544e7e",
         "first_seen": "2026-12-22 01:47 UTC"
+      },
+      {
+        "pet": "ssbd",
+        "source": "amtv",
+        "you_side": [
+          {
+            "name": "Strawberry Shortcake Bat Dragon",
+            "badges": "FR",
+            "count": 1
+          }
+        ],
+        "them_side": [
+          {
+            "name": "Kangaroo",
+            "badges": "FR",
+            "count": 1,
+            "amtv_id": "20"
+          },
+          {
+            "name": "Crocodile",
+            "badges": "R",
+            "count": 1,
+            "amtv_id": "30"
+          },
+          {
+            "name": "Dango Penguins",
+            "badges": "NR",
+            "count": 1,
+            "amtv_id": "3093"
+          }
+        ],
+        "you_rp": 38.0,
+        "them_rp": 39.0,
+        "win_lose": "W by 1 RP",
+        "username": "biaaa160411",
+        "lister": null,
+        "status": "Completed",
+        "rel_time": "3 hour(s) ago",
+        "exact_time": "2026-12-21 23:11:15",
+        "fingerprint": "b4451733c705c38a474c",
+        "first_seen": "2026-12-22 07:59 UTC"
       },
       {
         "pet": "ssbd",
@@ -1967,122 +2036,6 @@
         "exact_time": "2026-12-18 09:59:49",
         "fingerprint": "11a32dcc80064bbfc1fa",
         "first_seen": "2026-12-18 18:26 UTC"
-      },
-      {
-        "pet": "ssbd",
-        "source": "elvebredd",
-        "you_side": [],
-        "them_side": [
-          {
-            "name": "Strawberry Shortcake Bat Dragon",
-            "badges": "plain",
-            "count": 1
-          },
-          {
-            "name": "Strawberry Shortcake Bat Dragon Backpack",
-            "badges": "plain",
-            "count": 1
-          },
-          {
-            "name": "Strawberry Shortcake Bat Dragon Sticker",
-            "badges": "plain",
-            "count": 1
-          }
-        ],
-        "you_rp": null,
-        "them_rp": null,
-        "win_lose": null,
-        "username": "ijffjgi",
-        "lister": null,
-        "status": "offer",
-        "rel_time": "13s ago",
-        "exact_time": null,
-        "split_verified": false,
-        "fingerprint": "elve-b98cd1d21e4ccf3a2288",
-        "first_seen": "2026-12-18 07:10 UTC"
-      },
-      {
-        "pet": "ssbd",
-        "source": "elvebredd",
-        "you_side": [],
-        "them_side": [
-          {
-            "name": "Hyena",
-            "badges": "MFR",
-            "count": 1
-          },
-          {
-            "name": "Strawberry Shortcake Bat Dragon",
-            "badges": "FR",
-            "count": 1
-          },
-          {
-            "name": "Fly A Pet Potion Forever",
-            "badges": "FR",
-            "count": 1
-          },
-          {
-            "name": "Ride A Pet Potion Forever",
-            "badges": "FR",
-            "count": 1
-          },
-          {
-            "name": "Pet Handler Pro Certificate",
-            "badges": "FR",
-            "count": 1
-          },
-          {
-            "name": "Shadow Aura",
-            "badges": "FR",
-            "count": 1
-          },
-          {
-            "name": "Firey Aura",
-            "badges": "FR",
-            "count": 1
-          },
-          {
-            "name": "Flower Aura",
-            "badges": "FR",
-            "count": 1
-          },
-          {
-            "name": "Bunny Swirl",
-            "badges": "FR",
-            "count": 1
-          },
-          {
-            "name": "Mirai Moth",
-            "badges": "N",
-            "count": 1
-          },
-          {
-            "name": "Evil Chickatrice",
-            "badges": "N",
-            "count": 1
-          },
-          {
-            "name": "Golden Unicorn",
-            "badges": "FR",
-            "count": 1
-          },
-          {
-            "name": "Slimingo",
-            "badges": "FR",
-            "count": 1
-          }
-        ],
-        "you_rp": null,
-        "them_rp": null,
-        "win_lose": null,
-        "username": "EVl_ME0W",
-        "lister": null,
-        "status": "offer",
-        "rel_time": "14s ago",
-        "exact_time": null,
-        "split_verified": false,
-        "fingerprint": "elve-a1b3944a891c1efb5e59",
-        "first_seen": "2026-12-18 07:10 UTC"
       }
     ],
     "monkey_king": [
@@ -3833,5 +3786,5 @@
       }
     ]
   },
-  "last_check_at": "2026-12-22T01:47:16.524943+00:00"
+  "last_check_at": "2026-12-22T07:59:34.076272+00:00"
 }
