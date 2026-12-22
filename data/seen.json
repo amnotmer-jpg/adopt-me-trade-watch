@@ -49,6 +49,7 @@
       "elve-4c0e3976eec9d73d31aa",
       "elve-4dfde037332de8513e6e",
       "elve-53c0dd2096731754497b",
+      "elve-547807462b972c477f6c",
       "elve-63292c44c8e07e006a0a",
       "elve-66802903b753b77d277e",
       "elve-75ff600cced1e46cf263",
@@ -90,7 +91,6 @@
       "3d264d385b262b88867d",
       "40fce29f44adb1c05b13",
       "452a4ba2ef5ab3f30488",
-      "4c32b76f9d8cc71feeea",
       "4e5fe00c59378c414f59",
       "5e7bab185185232727ca",
       "62e8a0c5244a947bf57f",
@@ -109,7 +109,6 @@
       "d8331e3720be1015ba49",
       "de01e0658f2d324e40f3",
       "edca10409faeb947e6af",
-      "elve-07e519c09464b7750fe3",
       "elve-0cf2f2defe8ad5c31f18",
       "elve-154531e6bc1a7a74942f",
       "elve-1b63cb4feb76b1e42877",
@@ -122,6 +121,7 @@
       "elve-508fd68d1440050c44fe",
       "elve-51bbd5c394357a64d138",
       "elve-5e0e5845ef6e5507f254",
+      "elve-654d5f59ee1448544e7e",
       "elve-68a52e7d08e5c8a7a81e",
       "elve-70919d57a7a1b29a5e75",
       "elve-73d94f852db5a935e1cb",
@@ -136,10 +136,10 @@
       "elve-d493c6a5e3f67857a71a",
       "elve-d7e53a9e46a1fd75f155",
       "elve-dcf67feca444da10be09",
-      "elve-f5cf1fc062b05783c894",
       "f3181ee7d4165183cf6a",
       "f427f2a508d56c7fc327",
-      "f449d11756a6c2cf9cc6"
+      "f449d11756a6c2cf9cc6",
+      "fa010307492f8fcadcb4"
     ],
     "monkey_king": [
       "171fd46ef31374f5d292",
@@ -184,6 +184,29 @@
   },
   "records": {
     "sugar_axolotl": [
+      {
+        "pet": "sugar_axolotl",
+        "source": "elvebredd",
+        "you_side": [],
+        "them_side": [
+          {
+            "name": "Sugar Axolotl",
+            "badges": "plain",
+            "count": 1
+          }
+        ],
+        "you_rp": null,
+        "them_rp": null,
+        "win_lose": null,
+        "username": "Lupubagagdookey",
+        "lister": null,
+        "status": "offer",
+        "rel_time": "9s ago",
+        "exact_time": null,
+        "split_verified": false,
+        "fingerprint": "elve-547807462b972c477f6c",
+        "first_seen": "2026-12-22 01:47 UTC"
+      },
       {
         "pet": "sugar_axolotl",
         "source": "elvebredd",
@@ -856,14 +879,26 @@
         "exact_time": "2026-12-15 13:42:00",
         "fingerprint": "76ddfd66707d40c2cdf1",
         "first_seen": "2026-12-15 20:26 UTC"
-      },
+      }
+    ],
+    "ssbd": [
       {
-        "pet": "sugar_axolotl",
+        "pet": "ssbd",
         "source": "elvebredd",
         "you_side": [],
         "them_side": [
           {
-            "name": "Sugar Axolotl",
+            "name": "Strawberry Shortcake Bat Dragon",
+            "badges": "plain",
+            "count": 1
+          },
+          {
+            "name": "Strawberry Shortcake Bat Dragon Backpack",
+            "badges": "plain",
+            "count": 1
+          },
+          {
+            "name": "Strawberry Shortcake Bat Dragon Sticker",
             "badges": "plain",
             "count": 1
           }
@@ -871,17 +906,15 @@
         "you_rp": null,
         "them_rp": null,
         "win_lose": null,
-        "username": "Chocolatte317",
+        "username": "Lupubagagdookey",
         "lister": null,
         "status": "offer",
-        "rel_time": "8s ago",
+        "rel_time": "14s ago",
         "exact_time": null,
         "split_verified": false,
-        "fingerprint": "elve-0c3c058a27e3af79938f",
-        "first_seen": "2026-12-15 01:23 UTC"
-      }
-    ],
-    "ssbd": [
+        "fingerprint": "elve-654d5f59ee1448544e7e",
+        "first_seen": "2026-12-22 01:47 UTC"
+      },
       {
         "pet": "ssbd",
         "source": "elvebredd",
@@ -2050,39 +2083,6 @@
         "split_verified": false,
         "fingerprint": "elve-a1b3944a891c1efb5e59",
         "first_seen": "2026-12-18 07:10 UTC"
-      },
-      {
-        "pet": "ssbd",
-        "source": "elvebredd",
-        "you_side": [],
-        "them_side": [
-          {
-            "name": "Strawberry Shortcake Bat Dragon",
-            "badges": "plain",
-            "count": 1
-          },
-          {
-            "name": "Strawberry Shortcake Bat Dragon Backpack",
-            "badges": "plain",
-            "count": 1
-          },
-          {
-            "name": "Strawberry Shortcake Bat Dragon Sticker",
-            "badges": "plain",
-            "count": 1
-          }
-        ],
-        "you_rp": null,
-        "them_rp": null,
-        "win_lose": null,
-        "username": "Haiku",
-        "lister": null,
-        "status": "offer",
-        "rel_time": "15s ago",
-        "exact_time": null,
-        "split_verified": false,
-        "fingerprint": "elve-0cf2f2defe8ad5c31f18",
-        "first_seen": "2026-12-18 01:39 UTC"
       }
     ],
     "monkey_king": [
@@ -3833,5 +3833,5 @@
       }
     ]
   },
-  "last_check_at": "2026-12-21T19:32:43.999017+00:00"
+  "last_check_at": "2026-12-22T01:47:16.524943+00:00"
 }

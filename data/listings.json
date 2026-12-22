@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21 19:32 UTC",
+  "generated_at": "2026-12-22 01:47 UTC",
   "pets": [
     {
       "key": "sugar_axolotl",
@@ -12,7 +12,7 @@
         "mega": 170.0
       },
       "amtv_status": "page ok; snapshot ok (42 rows)",
-      "elvebredd_status": "catalog read (3 of 3 pets found); browser ok (3 cards via search-text; dropped 1 substring-fragment cards)",
+      "elvebredd_status": "catalog read (3 of 3 pets found); browser ok (2 cards via search-text; dropped 1 substring-fragment cards)",
       "new_items": [
         {
           "source": "elvebredd",
@@ -24,19 +24,40 @@
               "count": 1
             }
           ],
-          "username": "alfried",
+          "username": "Lupubagagdookey",
           "lister": null,
           "status": "offer",
-          "rel_time": "8s ago",
+          "rel_time": "9s ago",
           "exact_time": null,
           "you_rp": null,
           "them_rp": null,
           "note": "split unverified \u2014 sides may be swapped",
-          "first_seen": "2026-12-21 19:32 UTC",
-          "fingerprint": "elve-fa500ec87f15551a01f2"
+          "first_seen": "2026-12-22 01:47 UTC",
+          "fingerprint": "elve-547807462b972c477f6c"
         }
       ],
       "recent_items": [
+        {
+          "source": "elvebredd",
+          "you_side": [],
+          "them_side": [
+            {
+              "name": "Sugar Axolotl",
+              "badges": "plain",
+              "count": 1
+            }
+          ],
+          "username": "Lupubagagdookey",
+          "lister": null,
+          "status": "offer",
+          "rel_time": "9s ago",
+          "exact_time": null,
+          "you_rp": null,
+          "them_rp": null,
+          "note": "split unverified \u2014 sides may be swapped",
+          "first_seen": "2026-12-22 01:47 UTC",
+          "fingerprint": "elve-547807462b972c477f6c"
+        },
         {
           "source": "elvebredd",
           "you_side": [],
@@ -225,27 +246,6 @@
           "note": "split unverified \u2014 sides may be swapped",
           "first_seen": "2026-12-20 01:50 UTC",
           "fingerprint": "elve-8f00524d4f03af8bf821"
-        },
-        {
-          "source": "elvebredd",
-          "you_side": [],
-          "them_side": [
-            {
-              "name": "Sugar Axolotl",
-              "badges": "plain",
-              "count": 1
-            }
-          ],
-          "username": "verxg1w",
-          "lister": null,
-          "status": "offer",
-          "rel_time": "8s ago",
-          "exact_time": null,
-          "you_rp": null,
-          "them_rp": null,
-          "note": "split unverified \u2014 sides may be swapped",
-          "first_seen": "2026-12-19 23:06 UTC",
-          "fingerprint": "elve-2f25794d28a697bc73a1"
         }
       ]
     },
@@ -254,28 +254,28 @@
       "name": "Strawberry Shortcake Bat Dragon",
       "amtv_value": 38.0,
       "elvebredd": {
-        "regular": 48.0,
-        "no_potion": 46.0,
-        "neon": 119.0,
+        "regular": 50.0,
+        "no_potion": 48.0,
+        "neon": 123.0,
         "mega": 386.0
       },
-      "amtv_status": "page ok; snapshot ok (37 rows)",
-      "elvebredd_status": "catalog read (3 of 3 pets found); browser ok (3 cards via search-text; dropped 1 substring-fragment cards)",
+      "amtv_status": "page ok; snapshot ok (36 rows)",
+      "elvebredd_status": "catalog read (3 of 3 pets found); browser ok (2 cards via search-text; dropped 1 substring-fragment cards)",
       "new_items": [
         {
           "source": "amtv",
           "you_side": [
             {
-              "name": "Goat",
+              "name": "Frost Unicorn",
               "badges": "NFR",
               "count": 1,
-              "amtv_id": "1174"
+              "amtv_id": "1538"
             },
             {
-              "name": "Lion",
-              "badges": "plain",
+              "name": "icon #4453",
+              "badges": "FR",
               "count": 1,
-              "amtv_id": "18"
+              "amtv_id": "4453"
             }
           ],
           "them_side": [
@@ -285,16 +285,16 @@
               "count": 1
             }
           ],
-          "username": "Tungtungtung...",
+          "username": "sairitaroblo...",
           "lister": null,
-          "status": "Completed",
-          "rel_time": "6 hour(s) ago",
-          "exact_time": "2026-12-21 08:02:31",
-          "you_rp": 42.0,
-          "them_rp": 38.0,
-          "note": "Offer vs listed value: L by 4 RP",
-          "first_seen": "2026-12-21 19:32 UTC",
-          "fingerprint": "7cb7876136bf26f8ef2c"
+          "status": "Active",
+          "rel_time": "8 day(s) ago",
+          "exact_time": "2026-12-13 19:06:00",
+          "you_rp": 58.0,
+          "them_rp": 46.0,
+          "note": "Offer vs listed value: L by 12 RP",
+          "first_seen": "2026-12-22 01:47 UTC",
+          "fingerprint": "fa010307492f8fcadcb4"
         },
         {
           "source": "elvebredd",
@@ -316,103 +316,7 @@
               "count": 1
             }
           ],
-          "username": "alfried",
-          "lister": null,
-          "status": "offer",
-          "rel_time": "13s ago",
-          "exact_time": null,
-          "you_rp": null,
-          "them_rp": null,
-          "note": "split unverified \u2014 sides may be swapped",
-          "first_seen": "2026-12-21 19:32 UTC",
-          "fingerprint": "elve-70919d57a7a1b29a5e75"
-        },
-        {
-          "source": "elvebredd",
-          "you_side": [],
-          "them_side": [
-            {
-              "name": "Add",
-              "badges": "MFR",
-              "count": 1
-            },
-            {
-              "name": "Mini Pig",
-              "badges": "MFR",
-              "count": 1
-            },
-            {
-              "name": "Siamese Cat",
-              "badges": "MFR",
-              "count": 1
-            },
-            {
-              "name": "Cabbit",
-              "badges": "NR",
-              "count": 1
-            },
-            {
-              "name": "Honey Badger",
-              "badges": "MFR",
-              "count": 1
-            },
-            {
-              "name": "Munchkin Cat",
-              "badges": "MFR",
-              "count": 2
-            },
-            {
-              "name": "Owlbear",
-              "badges": "MFR",
-              "count": 2
-            },
-            {
-              "name": "Rainbow Maker",
-              "badges": "MFR",
-              "count": 1
-            },
-            {
-              "name": "Goose",
-              "badges": "R",
-              "count": 2
-            },
-            {
-              "name": "Strawberry Shortcake Bat Dragon",
-              "badges": "FR",
-              "count": 2
-            },
-            {
-              "name": "Hot Doggo",
-              "badges": "FR",
-              "count": 1
-            },
-            {
-              "name": "Cabbit",
-              "badges": "R",
-              "count": 1
-            },
-            {
-              "name": "Crocodile",
-              "badges": "NFR",
-              "count": 1
-            },
-            {
-              "name": "Peppermint Penguin",
-              "badges": "FR",
-              "count": 1
-            },
-            {
-              "name": "Lamb",
-              "badges": "MFR",
-              "count": 1
-            },
-            {
-              "name": "Turtle",
-              "badges": "FR",
-              "count": 1
-            }
-          ],
-          "username": "Mitchelle24",
+          "username": "Lupubagagdookey",
           "lister": null,
           "status": "offer",
           "rel_time": "14s ago",
@@ -420,11 +324,42 @@
           "you_rp": null,
           "them_rp": null,
           "note": "split unverified \u2014 sides may be swapped",
-          "first_seen": "2026-12-21 19:32 UTC",
-          "fingerprint": "elve-be776547363984998858"
+          "first_seen": "2026-12-22 01:47 UTC",
+          "fingerprint": "elve-654d5f59ee1448544e7e"
         }
       ],
       "recent_items": [
+        {
+          "source": "elvebredd",
+          "you_side": [],
+          "them_side": [
+            {
+              "name": "Strawberry Shortcake Bat Dragon",
+              "badges": "plain",
+              "count": 1
+            },
+            {
+              "name": "Strawberry Shortcake Bat Dragon Backpack",
+              "badges": "plain",
+              "count": 1
+            },
+            {
+              "name": "Strawberry Shortcake Bat Dragon Sticker",
+              "badges": "plain",
+              "count": 1
+            }
+          ],
+          "username": "Lupubagagdookey",
+          "lister": null,
+          "status": "offer",
+          "rel_time": "14s ago",
+          "exact_time": null,
+          "you_rp": null,
+          "them_rp": null,
+          "note": "split unverified \u2014 sides may be swapped",
+          "first_seen": "2026-12-22 01:47 UTC",
+          "fingerprint": "elve-654d5f59ee1448544e7e"
+        },
         {
           "source": "elvebredd",
           "you_side": [],
@@ -779,37 +714,6 @@
           "note": "split unverified \u2014 sides may be swapped",
           "first_seen": "2026-12-20 20:46 UTC",
           "fingerprint": "elve-1b63cb4feb76b1e42877"
-        },
-        {
-          "source": "elvebredd",
-          "you_side": [],
-          "them_side": [
-            {
-              "name": "Strawberry Shortcake Bat Dragon",
-              "badges": "plain",
-              "count": 1
-            },
-            {
-              "name": "Strawberry Shortcake Bat Dragon Backpack",
-              "badges": "plain",
-              "count": 1
-            },
-            {
-              "name": "Strawberry Shortcake Bat Dragon Sticker",
-              "badges": "plain",
-              "count": 1
-            }
-          ],
-          "username": "UOEYWid",
-          "lister": null,
-          "status": "offer",
-          "rel_time": "14s ago",
-          "exact_time": null,
-          "you_rp": null,
-          "them_rp": null,
-          "note": "split unverified \u2014 sides may be swapped",
-          "first_seen": "2026-12-20 17:46 UTC",
-          "fingerprint": "elve-22b91d07d6ac8ebe4c3e"
         }
       ]
     },
@@ -824,7 +728,7 @@
         "mega": 532.0
       },
       "amtv_status": "page ok; snapshot ok (19 rows)",
-      "elvebredd_status": "catalog read (3 of 3 pets found); browser ok (3 cards via search-text; dropped 1 substring-fragment cards)",
+      "elvebredd_status": "catalog read (3 of 3 pets found); browser ok (2 cards via search-text; dropped 1 substring-fragment cards)",
       "new_items": [],
       "recent_items": [
         {
@@ -1277,9 +1181,9 @@
     "default_interval_min": 15,
     "windows": [],
     "boost": null,
-    "last_check_at": "2026-12-21T19:32:43.999017+00:00",
+    "last_check_at": "2026-12-22T01:47:16.524943+00:00",
     "effective_interval_min": 15,
     "effective_source": "default",
-    "next_check_at": "2026-12-21T19:47:43.999017+00:00"
+    "next_check_at": "2026-12-22T02:02:16.524943+00:00"
   }
 }
