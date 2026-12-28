@@ -21,7 +21,6 @@
       "35243c572738059eb4c3",
       "3b4587077d6bc306e0bd",
       "3b527e0c594dc29456d2",
-      "4942cec0d735fd52b930",
       "53619bb9ae0aef7c2f26",
       "53830f7d38af305a720f",
       "5a197d6cf4a8a156a2ce",
@@ -62,10 +61,10 @@
       "elve-73cfdd610d6e956bf30f",
       "elve-757d392b3403c83d40e3",
       "elve-866f6077017527d6e644",
-      "elve-895f9da850c2dce0e1f4",
       "elve-9647b785445ae5db9aba",
       "elve-a059b22c5398fe367934",
       "elve-a800052c349aa52bfce2",
+      "elve-b3e5ad9643daeef9062b",
       "elve-c9b585e99d3e3588f618",
       "elve-cd0947574988e3dc2acb",
       "elve-db6af71a101b4535fdda",
@@ -83,27 +82,29 @@
       "045a59c3d80fe53fab43",
       "06e49c89bb142a3b32be",
       "0bb71a906c609fbdd977",
-      "0bc526f032fa1e62e35f",
       "0f6be39ab462c96eef9f",
       "101715306b95ec662a3c",
-      "1055f9f58f9b7102ac1f",
       "106ba3fc61377302eb9c",
-      "1ac82099261b4fcd2ea5",
-      "200989a175c01bf53ae5",
+      "11085fd74e56f2255bc3",
       "20c4f2c311055f4a7f88",
       "2696ab82270ff3d60ff2",
       "2aabfbb0e5a8aa700f23",
       "2b2c84add8184f80cb6f",
+      "335ba41d0065604c6daf",
       "3375c72d437df99436d6",
       "34b02dab01a511452c0f",
       "363319097508dfa400eb",
       "38afe1d050ad496ef4a0",
       "399a83df6a242c8e7fe2",
       "3cf3883c417df05a552a",
+      "3f1560fe78bbe0b735f8",
       "40fce29f44adb1c05b13",
       "443e165ad41d06819f67",
       "452a4ba2ef5ab3f30488",
       "49324db9757601d07d1a",
+      "4a1898fb7888ff7ae1fd",
+      "4cf9fc887e97530b7765",
+      "4e0579cfd04ac4667b1e",
       "4e5fe00c59378c414f59",
       "4ec0a361dc81aa3eff9b",
       "4fd856228023cea99daf",
@@ -113,15 +114,10 @@
       "5e7bab185185232727ca",
       "5f57d9d47f4126b50032",
       "6054f7e902ea46cc79ae",
-      "60a017da28c4ae02e794",
       "627fa45c091e1ebda5a1",
       "62e8a0c5244a947bf57f",
-      "63b4c63ecf163b0a7974",
-      "64144d271550f2abf87c",
-      "658ac03b1e3a488af07a",
       "65b926ac8b863e66601a",
       "66c0be3e63cad6bc21e5",
-      "678857d7a03c4e670410",
       "6a7bda2b3d2bd45fdf3c",
       "6e18c4007ee0bb4e6e12",
       "6eb737a1c1c5ba6e0ac2",
@@ -129,19 +125,22 @@
       "73f8e04fa731a28c1c65",
       "76cb49dd9a7845b53daa",
       "7bc942595e8d2633c2a8",
+      "7c6affd97f4d0755e3e8",
       "7cb7876136bf26f8ef2c",
       "87bb9aafa3d28395535a",
-      "87edbefe2106e20bab47",
+      "8913aaa93837b53c4651",
       "8d80363b2e772de406f2",
       "989dafa1fe21678c63b3",
       "9c80113a31a8dccedc88",
       "ac4add05225f54c1d531",
+      "acc86c63868c99c60d39",
+      "ad8576f63459219d905e",
       "b10a5bf0ba9b88862c98",
       "b4451733c705c38a474c",
       "b9e96e55bc368a88c289",
       "bc0aa5f03e106c5dad6a",
       "be7f956656d0fe56952d",
-      "beab1a8a44db1023fe9c",
+      "c51ec7af1cbbe3cb712f",
       "ce188bb7c0db27b1736a",
       "ceaa3b0481f977e7d732",
       "d13481e5148e366ccfa4",
@@ -153,12 +152,14 @@
       "e0f1ee3105eba592dbac",
       "e2e6064d6f9a5f645164",
       "e5e33dc4db3396d5e32f",
+      "e9a9c479344f1884c47e",
+      "eb7b8383dd59ba92170a",
       "edca10409faeb947e6af",
       "ee6396974c5848e05279",
       "elve-4b0aad72913c49a6f766",
       "elve-713f22ccbb8f432ee573",
       "elve-bc51253f4db3e9c54335",
-      "elve-eb0f910e9b9d4b336bb0",
+      "elve-d8c6b7f874e2adc87199",
       "elve-f5b2759a91620b895bf8",
       "f3181ee7d4165183cf6a",
       "f449d11756a6c2cf9cc6",
@@ -217,6 +218,29 @@
   },
   "records": {
     "sugar_axolotl": [
+      {
+        "pet": "sugar_axolotl",
+        "source": "elvebredd",
+        "you_side": [],
+        "them_side": [
+          {
+            "name": "Sugar Axolotl",
+            "badges": "plain",
+            "count": 1
+          }
+        ],
+        "you_rp": null,
+        "them_rp": null,
+        "win_lose": null,
+        "username": "maximevantol",
+        "lister": null,
+        "status": "offer",
+        "rel_time": "9s ago",
+        "exact_time": null,
+        "split_verified": false,
+        "fingerprint": "elve-b3e5ad9643daeef9062b",
+        "first_seen": "2026-12-28 11:11 UTC"
+      },
       {
         "pet": "sugar_axolotl",
         "source": "elvebredd",
@@ -955,38 +979,360 @@
         "split_verified": false,
         "fingerprint": "elve-73cfdd610d6e956bf30f",
         "first_seen": "2026-12-24 19:58 UTC"
+      }
+    ],
+    "ssbd": [
+      {
+        "pet": "ssbd",
+        "source": "elvebredd",
+        "you_side": [],
+        "them_side": [
+          {
+            "name": "Strawberry Shortcake Bat Dragon",
+            "badges": "plain",
+            "count": 1
+          },
+          {
+            "name": "Strawberry Shortcake Bat Dragon Backpack",
+            "badges": "plain",
+            "count": 1
+          },
+          {
+            "name": "Strawberry Shortcake Bat Dragon Sticker",
+            "badges": "plain",
+            "count": 1
+          }
+        ],
+        "you_rp": null,
+        "them_rp": null,
+        "win_lose": null,
+        "username": "maximevantol",
+        "lister": null,
+        "status": "offer",
+        "rel_time": "14s ago",
+        "exact_time": null,
+        "split_verified": false,
+        "fingerprint": "elve-d8c6b7f874e2adc87199",
+        "first_seen": "2026-12-28 11:11 UTC"
       },
       {
-        "pet": "sugar_axolotl",
+        "pet": "ssbd",
         "source": "amtv",
         "you_side": [
           {
-            "name": "Emperor Gorilla",
+            "name": "icon #4514",
+            "badges": "FR",
+            "count": 1,
+            "amtv_id": "4514"
+          },
+          {
+            "name": "icon #4514",
             "badges": "plain",
             "count": 1,
-            "amtv_id": "1569"
+            "amtv_id": "4514"
+          },
+          {
+            "name": "icon #4514",
+            "badges": "plain",
+            "count": 1,
+            "amtv_id": "4514"
+          },
+          {
+            "name": "icon #4514",
+            "badges": "plain",
+            "count": 1,
+            "amtv_id": "4514"
+          },
+          {
+            "name": "Fly-A-Pet Potion",
+            "badges": "plain",
+            "count": 1,
+            "amtv_id": "146"
+          },
+          {
+            "name": "Ride-A-Pet Potion",
+            "badges": "plain",
+            "count": 1,
+            "amtv_id": "147"
           }
         ],
         "them_side": [
           {
-            "name": "Sugar Axolotl",
+            "name": "Strawberry Shortcake Bat Dragon",
+            "badges": "plain",
+            "count": 1
+          }
+        ],
+        "you_rp": 43.0,
+        "them_rp": 44.0,
+        "win_lose": "W by 1 RP",
+        "username": "ski1052",
+        "lister": null,
+        "status": "Active",
+        "rel_time": "34 minute(s) ago",
+        "exact_time": "2026-12-28 05:37:39",
+        "fingerprint": "4e0579cfd04ac4667b1e",
+        "first_seen": "2026-12-28 11:11 UTC"
+      },
+      {
+        "pet": "ssbd",
+        "source": "amtv",
+        "you_side": [
+          {
+            "name": "Goose",
+            "badges": "FR",
+            "count": 1,
+            "amtv_id": "1603"
+          },
+          {
+            "name": "Pig",
+            "badges": "plain",
+            "count": 1,
+            "amtv_id": "49"
+          }
+        ],
+        "them_side": [
+          {
+            "name": "Strawberry Shortcake Bat Dragon",
             "badges": "FR",
             "count": 1
           }
         ],
-        "you_rp": 9.0,
-        "them_rp": 9.0,
-        "win_lose": null,
-        "username": "RainBlueEyes",
+        "you_rp": 55.0,
+        "them_rp": 44.0,
+        "win_lose": "L by 11 RP",
+        "username": "davidadalbert",
         "lister": null,
         "status": "Active",
-        "rel_time": "24 minute(s) ago",
-        "exact_time": "2026-12-24 18:29:49",
-        "fingerprint": "bcefe8d71d4f78fd5b4e",
-        "first_seen": "2026-12-24 23:54 UTC"
-      }
-    ],
-    "ssbd": [
+        "rel_time": "37 minute(s) ago",
+        "exact_time": "2026-12-28 05:34:39",
+        "fingerprint": "11085fd74e56f2255bc3",
+        "first_seen": "2026-12-28 11:11 UTC"
+      },
+      {
+        "pet": "ssbd",
+        "source": "amtv",
+        "you_side": [
+          {
+            "name": "Strawberry Shortcake Bat Dragon",
+            "badges": "plain",
+            "count": 1
+          }
+        ],
+        "them_side": [
+          {
+            "name": "Chocolate Chip Bat Dragon",
+            "badges": "FR",
+            "count": 1,
+            "amtv_id": "1928"
+          }
+        ],
+        "you_rp": 44.0,
+        "them_rp": 39.0,
+        "win_lose": "L by 5 RP",
+        "username": "lightsaber00630",
+        "lister": null,
+        "status": "Active",
+        "rel_time": "47 minute(s) ago",
+        "exact_time": "2026-12-28 05:25:08",
+        "fingerprint": "acc86c63868c99c60d39",
+        "first_seen": "2026-12-28 11:11 UTC"
+      },
+      {
+        "pet": "ssbd",
+        "source": "amtv",
+        "you_side": [
+          {
+            "name": "Siamese Cat",
+            "badges": "FR",
+            "count": 1,
+            "amtv_id": "3022"
+          }
+        ],
+        "them_side": [
+          {
+            "name": "Strawberry Shortcake Bat Dragon",
+            "badges": "FR",
+            "count": 1
+          }
+        ],
+        "you_rp": 26.0,
+        "them_rp": 44.0,
+        "win_lose": "W by 18 RP",
+        "username": "fuxluu",
+        "lister": null,
+        "status": "Active",
+        "rel_time": "1 hour(s) ago",
+        "exact_time": "2026-12-28 04:53:50",
+        "fingerprint": "335ba41d0065604c6daf",
+        "first_seen": "2026-12-28 11:11 UTC"
+      },
+      {
+        "pet": "ssbd",
+        "source": "amtv",
+        "you_side": [
+          {
+            "name": "Strawberry Shortcake Bat Dragon",
+            "badges": "plain",
+            "count": 1,
+            "amtv_id": "1427"
+          },
+          {
+            "name": "icon #4498",
+            "badges": "plain",
+            "count": 1,
+            "amtv_id": "4498"
+          }
+        ],
+        "them_side": [
+          {
+            "name": "Strawberry Shortcake Bat Dragon",
+            "badges": "FR",
+            "count": 1
+          }
+        ],
+        "you_rp": 45.0,
+        "them_rp": 44.0,
+        "win_lose": "L by 1 RP",
+        "username": "Smh525",
+        "lister": null,
+        "status": "Active",
+        "rel_time": "2 hour(s) ago",
+        "exact_time": "2026-12-28 03:55:47",
+        "fingerprint": "e9a9c479344f1884c47e",
+        "first_seen": "2026-12-28 11:11 UTC"
+      },
+      {
+        "pet": "ssbd",
+        "source": "amtv",
+        "you_side": [
+          {
+            "name": "Strawberry Shortcake Bat Dragon",
+            "badges": "plain",
+            "count": 1
+          }
+        ],
+        "them_side": [
+          {
+            "name": "Copycat",
+            "badges": "plain",
+            "count": 1,
+            "amtv_id": "4370"
+          },
+          {
+            "name": "icon #4417",
+            "badges": "plain",
+            "count": 1,
+            "amtv_id": "4417"
+          },
+          {
+            "name": "icon #4493",
+            "badges": "plain",
+            "count": 1,
+            "amtv_id": "4493"
+          },
+          {
+            "name": "Count Slothula",
+            "badges": "plain",
+            "count": 1,
+            "amtv_id": "4396"
+          },
+          {
+            "name": "Stray Cat Dragon",
+            "badges": "plain",
+            "count": 1,
+            "amtv_id": "4397"
+          },
+          {
+            "name": "Cake Friend",
+            "badges": "plain",
+            "count": 1,
+            "amtv_id": "4308"
+          },
+          {
+            "name": "S'mores Raccoon",
+            "badges": "plain",
+            "count": 1,
+            "amtv_id": "4279"
+          },
+          {
+            "name": "Ride-A-Pet Potion",
+            "badges": "plain",
+            "count": 1,
+            "amtv_id": "147"
+          },
+          {
+            "name": "Fly-A-Pet Potion",
+            "badges": "plain",
+            "count": 1,
+            "amtv_id": "146"
+          },
+          {
+            "name": "Fly-A-Pet Potion",
+            "badges": "plain",
+            "count": 1,
+            "amtv_id": "146"
+          },
+          {
+            "name": "Motorized Sofa",
+            "badges": "plain",
+            "count": 1,
+            "amtv_id": "2246"
+          },
+          {
+            "name": "icon #4398",
+            "badges": "N",
+            "count": 1,
+            "amtv_id": "4398"
+          },
+          {
+            "name": "icon #4468",
+            "badges": "plain",
+            "count": 1,
+            "amtv_id": "4468"
+          },
+          {
+            "name": "Admin Abuse Egg",
+            "badges": "plain",
+            "count": 1,
+            "amtv_id": "4066"
+          },
+          {
+            "name": "Admin Abuse Egg",
+            "badges": "plain",
+            "count": 1,
+            "amtv_id": "4066"
+          },
+          {
+            "name": "Admin Abuse Egg",
+            "badges": "plain",
+            "count": 1,
+            "amtv_id": "4066"
+          },
+          {
+            "name": "Admin Abuse Egg",
+            "badges": "plain",
+            "count": 1,
+            "amtv_id": "4066"
+          },
+          {
+            "name": "Admin Abuse Egg",
+            "badges": "plain",
+            "count": 1,
+            "amtv_id": "4066"
+          }
+        ],
+        "you_rp": 44.0,
+        "them_rp": 15.6,
+        "win_lose": "L by 28.4 RP",
+        "username": "katuenwpfjhanhj",
+        "lister": null,
+        "status": "Active",
+        "rel_time": "2 hour(s) ago",
+        "exact_time": "2026-12-28 03:48:20",
+        "fingerprint": "eb7b8383dd59ba92170a",
+        "first_seen": "2026-12-28 11:11 UTC"
+      },
       {
         "pet": "ssbd",
         "source": "elvebredd",
@@ -1022,6 +1368,312 @@
       },
       {
         "pet": "ssbd",
+        "source": "amtv",
+        "you_side": [
+          {
+            "name": "Strawberry Shortcake Bat Dragon",
+            "badges": "plain",
+            "count": 1
+          }
+        ],
+        "them_side": [
+          {
+            "name": "icon #4453",
+            "badges": "N",
+            "count": 1,
+            "amtv_id": "4453"
+          }
+        ],
+        "you_rp": 44.0,
+        "them_rp": 34.0,
+        "win_lose": "L by 10 RP",
+        "username": "franstarq",
+        "lister": null,
+        "status": "Active",
+        "rel_time": "3 hour(s) ago",
+        "exact_time": "2026-12-28 02:45:53",
+        "fingerprint": "c51ec7af1cbbe3cb712f",
+        "first_seen": "2026-12-28 11:11 UTC"
+      },
+      {
+        "pet": "ssbd",
+        "source": "amtv",
+        "you_side": [
+          {
+            "name": "Munchkin Cat",
+            "badges": "FR",
+            "count": 1,
+            "amtv_id": "2999"
+          },
+          {
+            "name": "Munchkin Cat",
+            "badges": "FR",
+            "count": 1,
+            "amtv_id": "2999"
+          },
+          {
+            "name": "Munchkin Cat",
+            "badges": "FR",
+            "count": 1,
+            "amtv_id": "2999"
+          }
+        ],
+        "them_side": [
+          {
+            "name": "Strawberry Shortcake Bat Dragon",
+            "badges": "FR",
+            "count": 1
+          }
+        ],
+        "you_rp": 36.0,
+        "them_rp": 44.0,
+        "win_lose": "W by 8 RP",
+        "username": "XmasTree",
+        "lister": null,
+        "status": "Active",
+        "rel_time": "3 hour(s) ago",
+        "exact_time": "2026-12-28 02:20:31",
+        "fingerprint": "4cf9fc887e97530b7765",
+        "first_seen": "2026-12-28 11:11 UTC"
+      },
+      {
+        "pet": "ssbd",
+        "source": "amtv",
+        "you_side": [
+          {
+            "name": "Strawberry Shortcake Bat Dragon",
+            "badges": "FR",
+            "count": 1
+          }
+        ],
+        "them_side": [
+          {
+            "name": "Kitty Bat",
+            "badges": "MR",
+            "count": 1,
+            "amtv_id": "3049"
+          },
+          {
+            "name": "Halloween White Ghost Dragon",
+            "badges": "NFR",
+            "count": 1,
+            "amtv_id": "935"
+          },
+          {
+            "name": "Caelum Cervi",
+            "badges": "R",
+            "count": 1,
+            "amtv_id": "1703"
+          },
+          {
+            "name": "Aurora Fox",
+            "badges": "R",
+            "count": 1,
+            "amtv_id": "2669"
+          },
+          {
+            "name": "Frost Phoenix",
+            "badges": "plain",
+            "count": 1,
+            "amtv_id": "3955"
+          },
+          {
+            "name": "Ice Golem",
+            "badges": "FR",
+            "count": 1,
+            "amtv_id": "962"
+          },
+          {
+            "name": "Latte Kitsune",
+            "badges": "R",
+            "count": 1,
+            "amtv_id": "4119"
+          },
+          {
+            "name": "Irish Elk",
+            "badges": "plain",
+            "count": 1,
+            "amtv_id": "1437"
+          },
+          {
+            "name": "Blue Ringed Octopus",
+            "badges": "plain",
+            "count": 1,
+            "amtv_id": "1733"
+          },
+          {
+            "name": "Highland Cow",
+            "badges": "plain",
+            "count": 1,
+            "amtv_id": "1477"
+          },
+          {
+            "name": "Snowball Pug",
+            "badges": "plain",
+            "count": 1,
+            "amtv_id": "3912"
+          },
+          {
+            "name": "Pink Betta Fish",
+            "badges": "plain",
+            "count": 1,
+            "amtv_id": "2333"
+          },
+          {
+            "name": "Fanghorn Tortoise",
+            "badges": "N",
+            "count": 1,
+            "amtv_id": "2022"
+          },
+          {
+            "name": "Gingerbread Reindeer",
+            "badges": "N",
+            "count": 1,
+            "amtv_id": "1473"
+          },
+          {
+            "name": "Gingerbread Reindeer",
+            "badges": "N",
+            "count": 1,
+            "amtv_id": "1473"
+          }
+        ],
+        "you_rp": 44.0,
+        "them_rp": 58.0,
+        "win_lose": "W by 14 RP",
+        "username": "zappppp05",
+        "lister": null,
+        "status": "Active",
+        "rel_time": "4 hour(s) ago",
+        "exact_time": "2026-12-28 01:59:19",
+        "fingerprint": "8913aaa93837b53c4651",
+        "first_seen": "2026-12-28 11:11 UTC"
+      },
+      {
+        "pet": "ssbd",
+        "source": "amtv",
+        "you_side": [
+          {
+            "name": "Strawberry Shortcake Bat Dragon",
+            "badges": "plain",
+            "count": 1
+          }
+        ],
+        "them_side": [
+          {
+            "name": "icon #4514",
+            "badges": "plain",
+            "count": 1,
+            "amtv_id": "4514"
+          },
+          {
+            "name": "icon #4514",
+            "badges": "plain",
+            "count": 1,
+            "amtv_id": "4514"
+          },
+          {
+            "name": "icon #4514",
+            "badges": "plain",
+            "count": 1,
+            "amtv_id": "4514"
+          },
+          {
+            "name": "icon #4514",
+            "badges": "plain",
+            "count": 1,
+            "amtv_id": "4514"
+          }
+        ],
+        "you_rp": 44.0,
+        "them_rp": 40.0,
+        "win_lose": "L by 4 RP",
+        "username": "cloudyyaiko1124",
+        "lister": null,
+        "status": "Active",
+        "rel_time": "4 hour(s) ago",
+        "exact_time": "2026-12-28 01:45:02",
+        "fingerprint": "ad8576f63459219d905e",
+        "first_seen": "2026-12-28 11:11 UTC"
+      },
+      {
+        "pet": "ssbd",
+        "source": "amtv",
+        "you_side": [
+          {
+            "name": "Strawberry Shortcake Bat Dragon",
+            "badges": "FR",
+            "count": 1
+          }
+        ],
+        "them_side": [
+          {
+            "name": "icon #4514",
+            "badges": "plain",
+            "count": 1,
+            "amtv_id": "4514"
+          },
+          {
+            "name": "icon #4514",
+            "badges": "plain",
+            "count": 1,
+            "amtv_id": "4514"
+          },
+          {
+            "name": "icon #4514",
+            "badges": "plain",
+            "count": 1,
+            "amtv_id": "4514"
+          },
+          {
+            "name": "icon #4514",
+            "badges": "plain",
+            "count": 1,
+            "amtv_id": "4514"
+          }
+        ],
+        "you_rp": 44.0,
+        "them_rp": 40.0,
+        "win_lose": "L by 4 RP",
+        "username": "Ultravitamsunt",
+        "lister": null,
+        "status": "Completed",
+        "rel_time": "4 hour(s) ago",
+        "exact_time": "2026-12-28 01:23:44",
+        "fingerprint": "4a1898fb7888ff7ae1fd",
+        "first_seen": "2026-12-28 11:11 UTC"
+      },
+      {
+        "pet": "ssbd",
+        "source": "amtv",
+        "you_side": [
+          {
+            "name": "Strawberry Shortcake Bat Dragon",
+            "badges": "plain",
+            "count": 1
+          }
+        ],
+        "them_side": [
+          {
+            "name": "Fairy Bat Dragon",
+            "badges": "plain",
+            "count": 1,
+            "amtv_id": "2613"
+          }
+        ],
+        "you_rp": 44.0,
+        "them_rp": 26.0,
+        "win_lose": "L by 18 RP",
+        "username": "dovecarcass",
+        "lister": null,
+        "status": "Active",
+        "rel_time": "5 hour(s) ago",
+        "exact_time": "2026-12-28 00:28:05",
+        "fingerprint": "7c6affd97f4d0755e3e8",
+        "first_seen": "2026-12-28 11:11 UTC"
+      },
+      {
+        "pet": "ssbd",
         "source": "elvebredd",
         "you_side": [],
         "them_side": [
@@ -1052,6 +1704,83 @@
         "split_verified": false,
         "fingerprint": "elve-bc51253f4db3e9c54335",
         "first_seen": "2026-12-27 23:30 UTC"
+      },
+      {
+        "pet": "ssbd",
+        "source": "amtv",
+        "you_side": [
+          {
+            "name": "Strawberry Shortcake Bat Dragon",
+            "badges": "FR",
+            "count": 1
+          }
+        ],
+        "them_side": [
+          {
+            "name": "Arctic Dusk Dragon",
+            "badges": "NR",
+            "count": 1,
+            "amtv_id": "3098"
+          },
+          {
+            "name": "Phoenix",
+            "badges": "NFR",
+            "count": 1,
+            "amtv_id": "709"
+          },
+          {
+            "name": "Christmas Spirit",
+            "badges": "M",
+            "count": 1,
+            "amtv_id": "3911"
+          },
+          {
+            "name": "Water Moon Bear",
+            "badges": "M",
+            "count": 1,
+            "amtv_id": "1483"
+          },
+          {
+            "name": "Gumball Caterpillar",
+            "badges": "M",
+            "count": 1,
+            "amtv_id": "4076"
+          },
+          {
+            "name": "Water Rabbit",
+            "badges": "N",
+            "count": 1,
+            "amtv_id": "1487"
+          },
+          {
+            "name": "Puptune",
+            "badges": "N",
+            "count": 1,
+            "amtv_id": "2711"
+          },
+          {
+            "name": "Flower Power Duckling",
+            "badges": "N",
+            "count": 1,
+            "amtv_id": "1616"
+          },
+          {
+            "name": "Red Panda",
+            "badges": "M",
+            "count": 1,
+            "amtv_id": "105"
+          }
+        ],
+        "you_rp": 44.0,
+        "them_rp": 52.0,
+        "win_lose": "W by 8 RP",
+        "username": "Helpfulmeowy",
+        "lister": null,
+        "status": "Active",
+        "rel_time": "7 hour(s) ago",
+        "exact_time": "2026-12-27 22:33:19",
+        "fingerprint": "3f1560fe78bbe0b735f8",
+        "first_seen": "2026-12-28 11:11 UTC"
       },
       {
         "pet": "ssbd",
@@ -1718,610 +2447,6 @@
         "exact_time": "2026-12-27 14:37:22",
         "fingerprint": "fae1210e2057e215a49c",
         "first_seen": "2026-12-27 19:58 UTC"
-      },
-      {
-        "pet": "ssbd",
-        "source": "amtv",
-        "you_side": [
-          {
-            "name": "Goose",
-            "badges": "FR",
-            "count": 1,
-            "amtv_id": "1603"
-          }
-        ],
-        "them_side": [
-          {
-            "name": "Strawberry Shortcake Bat Dragon",
-            "badges": "FR",
-            "count": 1
-          }
-        ],
-        "you_rp": 44.0,
-        "them_rp": 44.0,
-        "win_lose": null,
-        "username": "Teddy156",
-        "lister": null,
-        "status": "Active",
-        "rel_time": "39 minute(s) ago",
-        "exact_time": "2026-12-27 14:19:30",
-        "fingerprint": "65b926ac8b863e66601a",
-        "first_seen": "2026-12-27 19:58 UTC"
-      },
-      {
-        "pet": "ssbd",
-        "source": "amtv",
-        "you_side": [
-          {
-            "name": "Strawberry Shortcake Bat Dragon",
-            "badges": "plain",
-            "count": 1
-          }
-        ],
-        "them_side": [
-          {
-            "name": "Black Panther",
-            "badges": "N",
-            "count": 1,
-            "amtv_id": "41"
-          },
-          {
-            "name": "Ride-A-Pet Potion",
-            "badges": "plain",
-            "count": 1,
-            "amtv_id": "147"
-          }
-        ],
-        "you_rp": 44.0,
-        "them_rp": 6.2,
-        "win_lose": "L by 37.8 RP",
-        "username": "tilli",
-        "lister": null,
-        "status": "Active",
-        "rel_time": "47 minute(s) ago",
-        "exact_time": "2026-12-27 14:11:49",
-        "fingerprint": "6eb737a1c1c5ba6e0ac2",
-        "first_seen": "2026-12-27 19:58 UTC"
-      },
-      {
-        "pet": "ssbd",
-        "source": "amtv",
-        "you_side": [
-          {
-            "name": "icon #4453",
-            "badges": "plain",
-            "count": 1,
-            "amtv_id": "4453"
-          },
-          {
-            "name": "icon #4453",
-            "badges": "plain",
-            "count": 1,
-            "amtv_id": "4453"
-          },
-          {
-            "name": "icon #4453",
-            "badges": "plain",
-            "count": 1,
-            "amtv_id": "4453"
-          },
-          {
-            "name": "icon #4453",
-            "badges": "plain",
-            "count": 1,
-            "amtv_id": "4453"
-          },
-          {
-            "name": "icon #4453",
-            "badges": "plain",
-            "count": 1,
-            "amtv_id": "4453"
-          },
-          {
-            "name": "icon #4453",
-            "badges": "plain",
-            "count": 1,
-            "amtv_id": "4453"
-          }
-        ],
-        "them_side": [
-          {
-            "name": "Strawberry Shortcake Bat Dragon",
-            "badges": "R",
-            "count": 1
-          }
-        ],
-        "you_rp": 46.0,
-        "them_rp": 44.0,
-        "win_lose": "L by 2 RP",
-        "username": "Boxyyy",
-        "lister": null,
-        "status": "Active",
-        "rel_time": "59 minute(s) ago",
-        "exact_time": "2026-12-27 13:59:17",
-        "fingerprint": "dac82d2411a78e0d1b02",
-        "first_seen": "2026-12-27 19:58 UTC"
-      },
-      {
-        "pet": "ssbd",
-        "source": "amtv",
-        "you_side": [
-          {
-            "name": "Parrot",
-            "badges": "plain",
-            "count": 1,
-            "amtv_id": "5"
-          }
-        ],
-        "them_side": [
-          {
-            "name": "Strawberry Shortcake Bat Dragon",
-            "badges": "plain",
-            "count": 1
-          }
-        ],
-        "you_rp": 185.0,
-        "them_rp": 44.0,
-        "win_lose": "L by 141 RP",
-        "username": "Saleo224",
-        "lister": null,
-        "status": "Active",
-        "rel_time": "1 hour(s) ago",
-        "exact_time": "2026-12-27 13:24:13",
-        "fingerprint": "9c80113a31a8dccedc88",
-        "first_seen": "2026-12-27 19:58 UTC"
-      },
-      {
-        "pet": "ssbd",
-        "source": "amtv",
-        "you_side": [
-          {
-            "name": "icon #4514",
-            "badges": "plain",
-            "count": 1,
-            "amtv_id": "4514"
-          },
-          {
-            "name": "icon #4514",
-            "badges": "plain",
-            "count": 1,
-            "amtv_id": "4514"
-          },
-          {
-            "name": "icon #4514",
-            "badges": "plain",
-            "count": 1,
-            "amtv_id": "4514"
-          },
-          {
-            "name": "icon #4514",
-            "badges": "plain",
-            "count": 1,
-            "amtv_id": "4514"
-          }
-        ],
-        "them_side": [
-          {
-            "name": "Strawberry Shortcake Bat Dragon",
-            "badges": "R",
-            "count": 1
-          }
-        ],
-        "you_rp": 40.0,
-        "them_rp": 44.0,
-        "win_lose": "W by 4 RP",
-        "username": "iloveyou3000",
-        "lister": null,
-        "status": "Active",
-        "rel_time": "1 hour(s) ago",
-        "exact_time": "2026-12-27 13:13:15",
-        "fingerprint": "49324db9757601d07d1a",
-        "first_seen": "2026-12-27 19:58 UTC"
-      },
-      {
-        "pet": "ssbd",
-        "source": "amtv",
-        "you_side": [
-          {
-            "name": "Strawberry Shortcake Bat Dragon",
-            "badges": "FR",
-            "count": 1
-          }
-        ],
-        "them_side": [
-          {
-            "name": "icon #4514",
-            "badges": "plain",
-            "count": 1,
-            "amtv_id": "4514"
-          },
-          {
-            "name": "icon #4514",
-            "badges": "plain",
-            "count": 1,
-            "amtv_id": "4514"
-          },
-          {
-            "name": "icon #4514",
-            "badges": "plain",
-            "count": 1,
-            "amtv_id": "4514"
-          }
-        ],
-        "you_rp": 44.0,
-        "them_rp": 30.0,
-        "win_lose": "L by 14 RP",
-        "username": "iloveyou3000",
-        "lister": null,
-        "status": "Active",
-        "rel_time": "1 hour(s) ago",
-        "exact_time": "2026-12-27 13:13:12",
-        "fingerprint": "87bb9aafa3d28395535a",
-        "first_seen": "2026-12-27 19:58 UTC"
-      },
-      {
-        "pet": "ssbd",
-        "source": "amtv",
-        "you_side": [
-          {
-            "name": "Strawberry Shortcake Bat Dragon",
-            "badges": "plain",
-            "count": 1
-          }
-        ],
-        "them_side": [
-          {
-            "name": "icon #4453",
-            "badges": "N",
-            "count": 1,
-            "amtv_id": "4453"
-          }
-        ],
-        "you_rp": 44.0,
-        "them_rp": 34.0,
-        "win_lose": "L by 10 RP",
-        "username": "franstarq",
-        "lister": null,
-        "status": "Active",
-        "rel_time": "1 hour(s) ago",
-        "exact_time": "2026-12-27 13:00:58",
-        "fingerprint": "7bc942595e8d2633c2a8",
-        "first_seen": "2026-12-27 19:58 UTC"
-      },
-      {
-        "pet": "ssbd",
-        "source": "amtv",
-        "you_side": [
-          {
-            "name": "Strawberry Shortcake Bat Dragon",
-            "badges": "FR",
-            "count": 1
-          }
-        ],
-        "them_side": [
-          {
-            "name": "Fairy Bat Dragon",
-            "badges": "FR",
-            "count": 1,
-            "amtv_id": "2613"
-          },
-          {
-            "name": "Ride-A-Pet Potion",
-            "badges": "plain",
-            "count": 1,
-            "amtv_id": "147"
-          },
-          {
-            "name": "Alley Cat",
-            "badges": "plain",
-            "count": 1,
-            "amtv_id": "1798"
-          },
-          {
-            "name": "Phoenix",
-            "badges": "plain",
-            "count": 1,
-            "amtv_id": "709"
-          }
-        ],
-        "you_rp": 44.0,
-        "them_rp": 32.0,
-        "win_lose": "L by 12 RP",
-        "username": "AntonioVenancio",
-        "lister": null,
-        "status": "Active",
-        "rel_time": "2 hour(s) ago",
-        "exact_time": "2026-12-27 12:51:09",
-        "fingerprint": "06e49c89bb142a3b32be",
-        "first_seen": "2026-12-27 19:58 UTC"
-      },
-      {
-        "pet": "ssbd",
-        "source": "amtv",
-        "you_side": [
-          {
-            "name": "icon #4514",
-            "badges": "plain",
-            "count": 1,
-            "amtv_id": "4514"
-          },
-          {
-            "name": "icon #4514",
-            "badges": "plain",
-            "count": 1,
-            "amtv_id": "4514"
-          },
-          {
-            "name": "icon #4514",
-            "badges": "plain",
-            "count": 1,
-            "amtv_id": "4514"
-          },
-          {
-            "name": "icon #4514",
-            "badges": "plain",
-            "count": 1,
-            "amtv_id": "4514"
-          }
-        ],
-        "them_side": [
-          {
-            "name": "Strawberry Shortcake Bat Dragon",
-            "badges": "FR",
-            "count": 1
-          }
-        ],
-        "you_rp": 40.0,
-        "them_rp": 44.0,
-        "win_lose": "W by 4 RP",
-        "username": "ski1052",
-        "lister": null,
-        "status": "Active",
-        "rel_time": "3 hour(s) ago",
-        "exact_time": "2026-12-27 11:22:17",
-        "fingerprint": "e0f1ee3105eba592dbac",
-        "first_seen": "2026-12-27 19:58 UTC"
-      },
-      {
-        "pet": "ssbd",
-        "source": "amtv",
-        "you_side": [
-          {
-            "name": "Goose",
-            "badges": "FR",
-            "count": 1,
-            "amtv_id": "1603"
-          }
-        ],
-        "them_side": [
-          {
-            "name": "Strawberry Shortcake Bat Dragon",
-            "badges": "FR",
-            "count": 1
-          }
-        ],
-        "you_rp": 44.0,
-        "them_rp": 44.0,
-        "win_lose": null,
-        "username": "Kokooo22",
-        "lister": null,
-        "status": "Active",
-        "rel_time": "5 minute(s) ago",
-        "exact_time": "2026-12-27 10:31:21",
-        "fingerprint": "ac4add05225f54c1d531",
-        "first_seen": "2026-12-27 15:36 UTC"
-      },
-      {
-        "pet": "ssbd",
-        "source": "amtv",
-        "you_side": [
-          {
-            "name": "icon #4514",
-            "badges": "plain",
-            "count": 1,
-            "amtv_id": "4514"
-          },
-          {
-            "name": "icon #4514",
-            "badges": "plain",
-            "count": 1,
-            "amtv_id": "4514"
-          },
-          {
-            "name": "icon #4514",
-            "badges": "plain",
-            "count": 1,
-            "amtv_id": "4514"
-          },
-          {
-            "name": "icon #4514",
-            "badges": "plain",
-            "count": 1,
-            "amtv_id": "4514"
-          }
-        ],
-        "them_side": [
-          {
-            "name": "Strawberry Shortcake Bat Dragon",
-            "badges": "plain",
-            "count": 1
-          }
-        ],
-        "you_rp": 40.0,
-        "them_rp": 44.0,
-        "win_lose": "W by 4 RP",
-        "username": "ski1052",
-        "lister": null,
-        "status": "Active",
-        "rel_time": "18 minute(s) ago",
-        "exact_time": "2026-12-27 10:18:33",
-        "fingerprint": "e2e6064d6f9a5f645164",
-        "first_seen": "2026-12-27 15:36 UTC"
-      },
-      {
-        "pet": "ssbd",
-        "source": "amtv",
-        "you_side": [
-          {
-            "name": "Strawberry Shortcake Bat Dragon",
-            "badges": "FR",
-            "count": 1
-          }
-        ],
-        "them_side": [
-          {
-            "name": "Red Panda",
-            "badges": "MFR",
-            "count": 1,
-            "amtv_id": "105"
-          },
-          {
-            "name": "Chimera",
-            "badges": "NR",
-            "count": 1,
-            "amtv_id": "1369"
-          },
-          {
-            "name": "2D Kitty",
-            "badges": "plain",
-            "count": 1,
-            "amtv_id": "3949"
-          },
-          {
-            "name": "Lavender Dragon",
-            "badges": "plain",
-            "count": 1,
-            "amtv_id": "1045"
-          },
-          {
-            "name": "Lavender Dragon",
-            "badges": "plain",
-            "count": 1,
-            "amtv_id": "1045"
-          },
-          {
-            "name": "Quokka",
-            "badges": "NR",
-            "count": 1,
-            "amtv_id": "1991"
-          },
-          {
-            "name": "Shadow Dragon Ducky",
-            "badges": "MFR",
-            "count": 1,
-            "amtv_id": "4195"
-          },
-          {
-            "name": "Strawberry Shortcake Ducky",
-            "badges": "M",
-            "count": 1,
-            "amtv_id": "4193"
-          },
-          {
-            "name": "Wolf",
-            "badges": "N",
-            "count": 1,
-            "amtv_id": "71"
-          },
-          {
-            "name": "Dirty Ducky",
-            "badges": "M",
-            "count": 1,
-            "amtv_id": "4197"
-          },
-          {
-            "name": "Rainbow Stroller",
-            "badges": "plain",
-            "count": 1,
-            "amtv_id": "379"
-          },
-          {
-            "name": "Frogspawn",
-            "badges": "M",
-            "count": 1,
-            "amtv_id": "1500"
-          },
-          {
-            "name": "Ketchup and Mustard Jetpack",
-            "badges": "plain",
-            "count": 1,
-            "amtv_id": "4225"
-          },
-          {
-            "name": "Halloween Black Mummy Cat",
-            "badges": "MR",
-            "count": 1,
-            "amtv_id": "939"
-          }
-        ],
-        "you_rp": 44.0,
-        "them_rp": 50.0,
-        "win_lose": "W by 6 RP",
-        "username": "SoraruSanYT",
-        "lister": null,
-        "status": "Active",
-        "rel_time": "23 minute(s) ago",
-        "exact_time": "2026-12-27 10:13:28",
-        "fingerprint": "66c0be3e63cad6bc21e5",
-        "first_seen": "2026-12-27 15:36 UTC"
-      },
-      {
-        "pet": "ssbd",
-        "source": "amtv",
-        "you_side": [
-          {
-            "name": "Goose",
-            "badges": "FR",
-            "count": 1,
-            "amtv_id": "1603"
-          }
-        ],
-        "them_side": [
-          {
-            "name": "Strawberry Shortcake Bat Dragon",
-            "badges": "FR",
-            "count": 1
-          }
-        ],
-        "you_rp": 44.0,
-        "them_rp": 44.0,
-        "win_lose": null,
-        "username": "Itzmecruel",
-        "lister": null,
-        "status": "Active",
-        "rel_time": "24 minute(s) ago",
-        "exact_time": "2026-12-27 10:12:05",
-        "fingerprint": "0055b04c8b552a4de225",
-        "first_seen": "2026-12-27 15:36 UTC"
-      },
-      {
-        "pet": "ssbd",
-        "source": "amtv",
-        "you_side": [
-          {
-            "name": "Strawberry Shortcake Bat Dragon",
-            "badges": "plain",
-            "count": 1
-          }
-        ],
-        "them_side": [
-          {
-            "name": "icon #4453",
-            "badges": "N",
-            "count": 1,
-            "amtv_id": "4453"
-          }
-        ],
-        "you_rp": 44.0,
-        "them_rp": 34.0,
-        "win_lose": "L by 10 RP",
-        "username": "franstarq",
-        "lister": null,
-        "status": "Active",
-        "rel_time": "34 minute(s) ago",
-        "exact_time": "2026-12-27 10:02:22",
-        "fingerprint": "ce188bb7c0db27b1736a",
-        "first_seen": "2026-12-27 15:36 UTC"
       }
     ],
     "monkey_king": [
@@ -3682,5 +3807,5 @@
       }
     ]
   },
-  "last_check_at": "2026-12-28T03:05:57.136367+00:00"
+  "last_check_at": "2026-12-28T11:11:42.232284+00:00"
 }
